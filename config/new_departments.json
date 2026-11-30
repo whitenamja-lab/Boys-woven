@@ -1,4 +1,3 @@
-
 {
   "departments": [
     {
@@ -20,6 +19,11 @@
       "id": "328",
       "name": "Department 328",
       "report_path": "reports/dept-328"
+    },
+    {
+      "id": "349",
+      "name": "A New Day · D349-01",
+      "report_path": "reports/dept-349"
     }
   ]
 }
