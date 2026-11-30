@@ -1,0 +1,3736 @@
+{
+  "generated": "2026-11-23",
+  "count": 124,
+  "items": [
+    {
+      "aid": "94616561",
+      "dpci": "349-01-0525",
+      "name": "Women's Faux Suede Midi Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "95% Recycled Polyester, 5% Spandex",
+      "fit": "Relaxed Fit",
+      "fabric": "Faux Suede",
+      "type": "Skirts",
+      "uuid": "71f5b80d-3043-48fe-baa3-47f40b2a669e",
+      "colors": [
+        [
+          "Brown Leopard Print",
+          "71f5b80d-3043-48fe-baa3-47f40b2a669e",
+          "",
+          ""
+        ],
+        [
+          "Burgundy",
+          "5011676a-f23f-4e89-ba1b-df9dae3aed89",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "94627931",
+      "dpci": "349-01-0691",
+      "name": "Women's Textured Satin Side-Tie Skirt - A New Day™",
+      "price": "$32.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Slim Fit",
+      "fabric": "Satin",
+      "type": "Skirts",
+      "uuid": "c3b711d6-7295-45f0-aec1-22d6b1f70e24",
+      "colors": [
+        [
+          "Lavender",
+          "c3b711d6-7295-45f0-aec1-22d6b1f70e24",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 10,
+      "sku": 10,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "94802067",
+      "dpci": "349-01-0633",
+      "name": "Women's Ruched Midi A-Line Skirt - A New Day™",
+      "price": "$40.00",
+      "material": "92% Lyocell, 8% Spandex",
+      "fit": "Casual Fit",
+      "fabric": "Knit",
+      "type": "Skirts",
+      "uuid": "753b39dd-aaa2-45a0-b34d-1f834eb31672",
+      "colors": [
+        [
+          "Aged Olive",
+          "",
+          "",
+          "180,167,128"
+        ],
+        [
+          "Medium Green",
+          "",
+          "",
+          "4,140,84"
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "94925370",
+      "dpci": "349-01-0749",
+      "name": "Women's Split Lace Trim A-Line Skirt - A New Day™",
+      "price": "$30.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Casual Fit",
+      "fabric": "Lace",
+      "type": "Skirts",
+      "uuid": "c63cf1dc-16a0-438d-b066-0c46b52e8c81",
+      "colors": [
+        [
+          "Black",
+          "",
+          "",
+          "27,27,34"
+        ],
+        [
+          "Black Dots",
+          "7014dd2a-c48f-40f9-a767-da91170360f2",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "94957060",
+      "dpci": "349-01-0773",
+      "name": "Women's High-Rise Wide Leg Trousers - A New Day™",
+      "price": "$35.00",
+      "material": "100% Polyester",
+      "fit": "Wide Leg with a Relaxed Fit",
+      "fabric": "Satin",
+      "type": "Pants",
+      "uuid": "31986776-21ad-4234-84ad-3caacb9a5ad3",
+      "colors": [
+        [
+          "Black",
+          "31986776-21ad-4234-84ad-3caacb9a5ad3",
+          "",
+          ""
+        ],
+        [
+          "Burgundy",
+          "02954049-bed3-47b9-ba7c-e0b4428ef9c9",
+          "",
+          ""
+        ],
+        [
+          "Dark Brown",
+          "d6f8a467-94f1-41dc-83e5-dbe66b84ab84",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "a7adfb0d-348d-4d31-bf3f-7b30bcdcf77f",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 4,
+      "nsize": 6,
+      "sku": 24,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "94991462",
+      "dpci": "349-01-0833",
+      "name": "Women's Mid-Rise Lounge Pull-On Pants - A New Day™",
+      "price": "$38.00",
+      "material": "43% Rayon, 41% Recycled Polyester, 16% Nylon",
+      "fit": "Slim Leg with a Slim Fit",
+      "fabric": "Knit",
+      "type": "Pants",
+      "uuid": "eb91f5e6-53f2-43cb-82f1-c4a89961746d",
+      "colors": [
+        [
+          "Beige",
+          "eb91f5e6-53f2-43cb-82f1-c4a89961746d",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95021553",
+      "dpci": "349-01-0917",
+      "name": "Women's Twisted Maxi A-Line Skirt - A New Day™",
+      "price": "$32.00",
+      "material": "92% Rayon, 8% Spandex",
+      "fit": "Casual Fit",
+      "fabric": "Knit",
+      "type": "Skirts",
+      "uuid": "9358f590-363f-410f-b774-7e069e2591dc",
+      "colors": [
+        [
+          "Smoked Pearl",
+          "",
+          "",
+          "118,109,124"
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95050917",
+      "dpci": "349-01-1013",
+      "name": "Women's High-Rise Wide Leg Satin Track Pull-On Pants - A New Day™",
+      "price": "$40.00",
+      "material": "100% Polyester",
+      "fit": "Wide Leg with a Relaxed Fit",
+      "fabric": "Satin",
+      "type": "Pants",
+      "uuid": "0b5b997d-b99b-4bbf-9e37-c83e946c6dd9",
+      "colors": [
+        [
+          "Dark Brown",
+          "7613f7da-11b5-4d56-b484-be9816f44bb1",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "54ec02f5-27bc-4201-9692-7a603bde6700",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95081518",
+      "dpci": "349-01-1131",
+      "name": "Women's High-Rise Lace Shorts - A New Day™",
+      "price": "$32.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Casual Fit",
+      "fabric": "Lace",
+      "type": "Shorts",
+      "uuid": "041ed2a3-13ff-46b8-8c51-caa4ba33e550",
+      "colors": [
+        [
+          "Berry Red",
+          "3f278789-373a-4b50-a767-ce1c2fc186c0",
+          "",
+          ""
+        ],
+        [
+          "Black",
+          "f9898f10-04c3-4f26-8e29-952f399f114f",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95097058",
+      "dpci": "349-01-1143",
+      "name": "Women's High-Rise Soft Joggers - A New Day™ Brown",
+      "price": "$38.00",
+      "material": "90% Recycled Polyester, 6% Rayon, 4% Spandex",
+      "fit": "Tapered Leg with a Regular Fit",
+      "fabric": "Knit",
+      "type": "Pants",
+      "uuid": "b083ea0e-ee36-4360-85af-696bc42cf098",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95135155",
+      "dpci": "349-01-1263",
+      "name": "Women's High-Rise Ribbed Wide Leg Pants - A New Day™",
+      "price": "$40.00",
+      "material": "74% Elastane, 22% Rayon, 4% Spandex",
+      "fit": "Wide Leg with a Relaxed Fit",
+      "fabric": "Ribbed",
+      "type": "Pants",
+      "uuid": "7b91f934-f522-4c02-858b-2ee5b1b982d8",
+      "colors": [
+        [
+          "Black",
+          "e294f348-ced5-4ebb-9ab9-cec961c9c90e",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "b6b4f745-d054-4f04-b08c-74809ee518f5",
+          "",
+          ""
+        ],
+        [
+          "Gray",
+          "97f7013e-23a3-42d0-9c83-5542b6b4f4a2",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95135156",
+      "dpci": "349-01-1239",
+      "name": "Women's High-Rise Satin Twill Balloon Pants - A New Day™",
+      "price": "$35.00",
+      "material": "100% Polyester",
+      "fit": "Baggy Leg with a Relaxed Fit",
+      "fabric": "Satin",
+      "type": "Pants",
+      "uuid": "16538196-3163-4510-8320-240b63521caa",
+      "colors": [
+        [
+          "Black",
+          "5f95a43a-3540-4cd8-ac93-5de62006ad6d",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "2b4afb44-e6fc-4a74-9153-d1eed254b43f",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95144016",
+      "dpci": "349-01-1311",
+      "name": "Women's Contrast Binding Mini Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Casual Fit",
+      "fabric": "Knit",
+      "type": "Skirts",
+      "uuid": "db9fa1b7-81fb-4218-a157-ccc0ba795e3a",
+      "colors": [
+        [
+          "Black",
+          "821cf787-00f1-4492-b487-8507aa98e03c",
+          "",
+          ""
+        ],
+        [
+          "Cream",
+          "db0b8558-7c72-4809-b967-5e9da1b0813e",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95144169",
+      "dpci": "349-01-1293",
+      "name": "Women's Straight Leg Lounge Pants - A New Day™",
+      "price": "$30.00",
+      "material": "92% Recycled Polyester, 8% Spandex",
+      "fit": "Straight Leg with a Casual Fit",
+      "fabric": "Knit",
+      "type": "Pants",
+      "uuid": "d3b46c6d-1040-4def-aa33-1c0b0037f3de",
+      "colors": [
+        [
+          "Black",
+          "d3b46c6d-1040-4def-aa33-1c0b0037f3de",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "976a9b0e-1e1e-4f38-a144-93a166677966",
+          "",
+          ""
+        ],
+        [
+          "Cream",
+          "ca59d684-8f28-46ef-9f61-74cb1d012dd6",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95144174",
+      "dpci": "349-01-1305",
+      "name": "Women's Straight Leg Ankle Pants - A New Day™ Black",
+      "price": "$45.00",
+      "material": "100% Polyurethane",
+      "fit": "Straight Leg with a Casual Fit",
+      "fabric": "Knit",
+      "type": "Pants",
+      "uuid": "ad63b35d-8342-4fca-a7b4-7d703a4c3227",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95144187",
+      "dpci": "349-01-1335",
+      "name": "Women's Lace Midi Skirt - A New Day™ White",
+      "price": "$38.00",
+      "material": "84% Nylon, 15% Spandex, 1% Other Fibers",
+      "fit": "Casual Fit",
+      "fabric": "Knit",
+      "type": "Skirts",
+      "uuid": "1084ac93-9f76-40a7-9b4e-5d50062288bf",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95170499",
+      "dpci": "349-01-1443",
+      "name": "Women's High-Rise Asymmetrical Midi A-Line Skirt - A New Day™ Rose Pink",
+      "price": "$42.00",
+      "material": "96% Recycled Polyester, 4% Spandex",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "37c33e00-6bb0-4c7a-8bdb-04641c2531a1",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95170501",
+      "dpci": "349-01-1707",
+      "name": "Women's Mid-Rise Drawstring Balloon Pants - A New Day™",
+      "price": "$38.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Tapered Leg with a Relaxed Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "2dbf7291-0096-4897-b6cf-f71be54dab55",
+      "colors": [
+        [
+          "Beige Check",
+          "d0b82f7f-8724-41ef-a58f-d32e78b9bb91",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95170515",
+      "dpci": "349-01-1449",
+      "name": "Women's High-Rise Midi Skirt - A New Day™ White Snakeskin",
+      "price": "$40.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "792f8e56-49cd-4948-abeb-c89004c8c717",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95187323",
+      "dpci": "349-01-1479",
+      "name": "Women's High-Rise Wide Leg Pull-On Pants - A New Day™ Olive",
+      "price": "$35.00",
+      "material": "64% Lyocell, 30% Rayon, 6% Nylon",
+      "fit": "Wide Leg with a Loose Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "e1ec18d1-a9fe-420a-871f-431a539c720e",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95274482",
+      "dpci": "349-01-1503",
+      "name": "Women's High-Rise Textured Wide Leg Trousers - A New Day™ Plum Purple",
+      "price": "$38.00",
+      "material": "81% Recycled Polyester, 17% Rayon, 2% Spandex",
+      "fit": "Wide Leg with a Relaxed Fit",
+      "fabric": "Knit",
+      "type": "Pants",
+      "uuid": "cff1f466-b241-4fb6-a739-1110a8650874",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "95274497",
+      "dpci": "349-01-2109",
+      "name": "Women's Mid-Rise Elastic Waistband Wide Leg Pants - A New Day™",
+      "price": "$36.00",
+      "material": "81% Recycled Polyester, 17% Rayon, 2% Spandex",
+      "fit": "Wide Leg with a Regular Fit",
+      "fabric": "Knit",
+      "type": "Pants",
+      "uuid": "11018068-fa4d-4a82-bbb2-dc59fa397f26",
+      "colors": [
+        [
+          "Oatmeal",
+          "11018068-fa4d-4a82-bbb2-dc59fa397f26",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1007836830",
+      "dpci": "349-01-1191",
+      "name": "Women's Barrel Leg Tencel Pants - A New Day™",
+      "price": "$45.00",
+      "material": "65% Cotton, 35% Lyocell",
+      "fit": "Barrel Leg with a Slim Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "3d5f3bf2-a9b1-48b6-98f8-fb67febb51f8",
+      "colors": [
+        [
+          "Gravel Beige",
+          "3d5f3bf2-a9b1-48b6-98f8-fb67febb51f8",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1009926866",
+      "dpci": "349-01-1569",
+      "name": "Women's Wide Leg Ankle Length Pull-On Track Pants - A New Day™",
+      "price": "$40.00",
+      "material": "93% Recycled Polyester, 7% Spandex",
+      "fit": "Wide Leg with a Casual Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "615582dd-4157-4b06-9b91-0bebec2fb341",
+      "colors": [
+        [
+          "Black",
+          "615582dd-4157-4b06-9b91-0bebec2fb341",
+          "",
+          ""
+        ],
+        [
+          "Light Brown",
+          "0a769cc2-2e3c-42e8-8ed5-4f5048c8691d",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1010651616",
+      "dpci": "349-01-1689",
+      "name": "Women's Barrel Long Midi Skirt - A New Day™ Dark Blue",
+      "price": "$32.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "b6bee721-a57a-4459-9a82-37cf870b7183",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1010651629",
+      "dpci": "349-01-1683",
+      "name": "Women's Ankle Length Relaxed Balloon Pants - A New Day™ Dark Blue",
+      "price": "$38.00",
+      "material": "56% Rayon, 29% Recycled Polyester, 15% Nylon",
+      "fit": "Relaxed Leg with a Loose Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "5ea36219-295b-478f-a419-510b686b468e",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011074261",
+      "dpci": "349-01-1725",
+      "name": "Women's Pull-On Shorts - A New Day™",
+      "price": "$32.00",
+      "material": "98% Recycled Polyester, 2% Spandex",
+      "fit": "Casual Fit",
+      "fabric": "Knit",
+      "type": "Shorts",
+      "uuid": "2dc3c3c6-7f05-49ab-8a58-24c404b78583",
+      "colors": [
+        [
+          "Cream Striped",
+          "c5c577eb-2802-42f4-b31c-4ac16f84b41c",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue Striped",
+          "ce345472-5202-459a-b855-8bbf74873081",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011074351",
+      "dpci": "349-01-1743",
+      "name": "Women's Low-Rise Drop Waist Flared Midi Wrap Skirt - A New Day™",
+      "price": "$38.00",
+      "material": "100% Cotton",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "b297cf73-f904-4613-858d-e3630701c5ea",
+      "colors": [
+        [
+          "Navy Blue",
+          "b297cf73-f904-4613-858d-e3630701c5ea",
+          "",
+          ""
+        ],
+        [
+          "White Floral",
+          "be3a1d3d-afd5-4090-8754-5cb6917c03b4",
+          "",
+          ""
+        ],
+        [
+          "Yellow Striped",
+          "9b948540-2832-4a89-9f84-a2fdab955e9a",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011079232",
+      "dpci": "349-01-1749",
+      "name": "Women's High-Rise Wide Leg Ribbed Pull-On Pants - A New Day™",
+      "price": "$35.00",
+      "material": "96% Rayon, 4% Spandex",
+      "fit": "Wide Leg with a Relaxed Fit",
+      "fabric": "2 x 2 Rib",
+      "type": "Pants",
+      "uuid": "5342ef42-9da6-440e-a1e3-3e98553440f5",
+      "colors": [
+        [
+          "Black",
+          "12a813ab-d325-4bf4-bd65-b4f1a7e0990f",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "e17026fc-5f60-4303-9e95-d3c8e7ddea4d",
+          "",
+          ""
+        ],
+        [
+          "Lilac Purple",
+          "525eb39c-2581-4f21-b98c-53ab85775b09",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011278673",
+      "dpci": "349-01-1641",
+      "name": "Women's Mid-Rise Wide Leg Shorts - A New Day™",
+      "price": "$35.00",
+      "material": "47% Lyocell, 38% Rayon, 9% Nylon, 6% Linen",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Shorts",
+      "uuid": "ede75702-d5b9-42dd-87f4-885b34c027d4",
+      "colors": [
+        [
+          "Khaki",
+          "ede75702-d5b9-42dd-87f4-885b34c027d4",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011408276",
+      "dpci": "349-01-0443",
+      "name": "Women's Split Detailed Flared Pants - A New Day™ Khaki",
+      "price": "$26.00",
+      "material": "62% Rayon, 32% Nylon, 6% Spandex",
+      "fit": "Flare with a Casual Fit",
+      "fabric": "Jersey",
+      "type": "Pants",
+      "uuid": "006136d8-652d-46e1-91ac-cb3a982ebeb5",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011428779",
+      "dpci": "349-01-1665",
+      "name": "Women's High-Rise Scuba Knit Capri Pants - A New Day™ Dark Brown",
+      "price": "$25.00",
+      "material": "56% Recycled Polyester, 40% Rayon, 4% Spandex",
+      "fit": "Slim Leg with a Slim Fit",
+      "fabric": "Scuba",
+      "type": "Pants",
+      "uuid": "d58f18d9-d1a4-415b-baa3-ad98ccd4c42d",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011428783",
+      "dpci": "349-01-1671",
+      "name": "Women's Mid-Rise Linen Blend Balloon Pants - A New Day™ Lemon Yellow",
+      "price": "$35.00",
+      "material": "52% Linen, 48% Rayon",
+      "fit": "Baggy Leg with a Relaxed Fit",
+      "fabric": "Linen",
+      "type": "Pants",
+      "uuid": "29ac5a68-0ddc-4817-9bf0-fa9717c0ee00",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011458593",
+      "dpci": "349-01-1821",
+      "name": "Women's High-Rise Elastic Waist Midi A-Line Skirt - A New Day™",
+      "price": "$39.00",
+      "material": "100% Cotton",
+      "fit": "Slim Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "f94ab27f-fda0-47f6-9b05-0e44986c33f8",
+      "colors": [
+        [
+          "Blue Floral",
+          "24a6ecae-6d58-4b0a-8b8b-8133383ef881",
+          "",
+          ""
+        ],
+        [
+          "White Floral",
+          "7b7ed73b-218e-40e5-b751-cef8a60d948c",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011458594",
+      "dpci": "349-01-1845",
+      "name": "Women's High-Rise Elastic Waist Drawstring Casual Shorts - A New Day™",
+      "price": "$35.00",
+      "material": "47% Lyocell, 38% Rayon, 9% Nylon, 6% Linen",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Shorts",
+      "uuid": "5f479cdb-7576-46f2-83d6-8b2ef520b7cb",
+      "colors": [
+        [
+          "Gray",
+          "394241a7-2a94-492f-96fb-4f1d1f51c696",
+          "",
+          ""
+        ],
+        [
+          "Yellow",
+          "dcab8dd6-aa05-4fd8-8f35-28a59c032f7a",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011458595",
+      "dpci": "349-01-1677",
+      "name": "Women's High-Rise Elastic Waist Barrel Leg Pants - A New Day™",
+      "price": "$40.00",
+      "material": "47% Lyocell, 38% Rayon, 9% Nylon, 6% Linen",
+      "fit": "Barrel Leg with a Regular Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "cb1a972e-db97-43d7-aec3-6c4f21a73e2a",
+      "colors": [
+        [
+          "Gray",
+          "4388e6a8-ab26-48d6-91ac-aacd567e2915",
+          "",
+          ""
+        ],
+        [
+          "Yellow",
+          "bf2ae9e8-be7f-4240-a8c9-45f02a42d9fd",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011458598",
+      "dpci": "349-01-1857",
+      "name": "Women's Mid-Rise Side-Button Midi Skirt - A New Day™",
+      "price": "$40.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "958acf32-e259-40c5-a801-9c43b99f29d0",
+      "colors": [
+        [
+          "White/Navy Blue Floral",
+          "400c6e1f-88f0-4e2d-a6f9-d3ffd098b84a",
+          "",
+          ""
+        ],
+        [
+          "White/Red Floral",
+          "dfaa11a3-be93-4e92-8f26-6ea786af87ed",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011590088",
+      "dpci": "349-01-1923",
+      "name": "Women's Bias-Cut Satin Skirt - A New Day™",
+      "price": "$26.00",
+      "material": "100% Polyester",
+      "fit": "Regular Fit",
+      "fabric": "Satin",
+      "type": "Skirts",
+      "uuid": "06dd6da7-d2f2-4d73-9f40-b46d9275bc39",
+      "colors": [
+        [
+          "Brown",
+          "efb379f6-6637-48c3-9be6-caef2d9e8f59",
+          "",
+          ""
+        ],
+        [
+          "Light Blue",
+          "4898f024-9693-4490-a823-d1679418fb66",
+          "",
+          ""
+        ],
+        [
+          "Red",
+          "a341ac82-1da5-48a5-b8ed-ad3d8022d0ae",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011590110",
+      "dpci": "349-01-1893",
+      "name": "Women's Mid-Rise Pull-On Shorts - A New Day™",
+      "price": "$24.00",
+      "material": "100% Polyester",
+      "fit": "Relaxed Fit",
+      "fabric": "Woven",
+      "type": "Shorts",
+      "uuid": "3580544b-d3d2-424c-a28b-60875c091f3c",
+      "colors": [
+        [
+          "Black",
+          "3580544b-d3d2-424c-a28b-60875c091f3c",
+          "",
+          ""
+        ],
+        [
+          "Light Blue",
+          "5419e65a-5db4-47cc-bc84-2e9356023cfc",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011590118",
+      "dpci": "349-01-1863",
+      "name": "Women's Mid-Rise Mini Pull-On Skirt - A New Day™",
+      "price": "$24.00",
+      "material": "100% Polyester",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "953257a1-93b4-48b3-9c06-88a3b395b9da",
+      "colors": [
+        [
+          "Light Blue",
+          "953257a1-93b4-48b3-9c06-88a3b395b9da",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011590120",
+      "dpci": "349-01-1947",
+      "name": "Women's Midi Pull-On Skirt - A New Day™",
+      "price": "$38.00",
+      "material": "100% Polyester",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "c24bbb6b-0d62-4df1-a9ef-eab5278c1366",
+      "colors": [
+        [
+          "Khaki",
+          "d61b1743-bb80-4401-a3de-e50a0df6ab7d",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011718476",
+      "dpci": "349-01-1971",
+      "name": "Women's Mermaid Maxi Bodycon Skirt - A New Day™",
+      "price": "$25.00",
+      "material": "95% Recycled Polyester, 5% Spandex",
+      "fit": "Slim Fit",
+      "fabric": "Jersey",
+      "type": "Skirts",
+      "uuid": "c3e30c07-a0c3-451d-a8f6-87a10109396b",
+      "colors": [
+        [
+          "Black",
+          "c3e30c07-a0c3-451d-a8f6-87a10109396b",
+          "",
+          ""
+        ],
+        [
+          "Sky Blue",
+          "63a67cde-f9fc-48bf-8359-42c377b8b091",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1011718478",
+      "dpci": "349-01-1965",
+      "name": "Women's High-Rise Flowy Shorts - A New Day™",
+      "price": "$25.00",
+      "material": "99% Recycled Polyester, 1% Spandex",
+      "fit": "Casual Fit",
+      "fabric": "Crepe",
+      "type": "Shorts",
+      "uuid": "485b3282-176d-4aa0-90f3-fa609ee8fdca",
+      "colors": [
+        [
+          "Dark Brown",
+          "485b3282-176d-4aa0-90f3-fa609ee8fdca",
+          "",
+          ""
+        ],
+        [
+          "Forest Green",
+          "972ff9d7-0edb-442b-b1b8-e257c479e130",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012051882",
+      "dpci": "349-01-2031",
+      "name": "Women's Foldover Waist Ribbed Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "92% Rayon, 8% Spandex",
+      "fit": "Relaxed Fit",
+      "fabric": "2 x 2 Rib",
+      "type": "Skirts",
+      "uuid": "df22f012-a538-4f71-8a82-d34ae50b34f0",
+      "colors": [
+        [
+          "Burgundy Striped",
+          "8f7ebc6c-3287-48d5-a18d-7599f025eccf",
+          "",
+          ""
+        ],
+        [
+          "Sky Blue",
+          "dde525fb-2f87-4d55-a69d-7b3860d5d841",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012051883",
+      "dpci": "349-01-2019",
+      "name": "Women's Mid-Rise Foldover Waist Ribbed Capri Culotte Pants - A New Day™ Burgundy Striped",
+      "price": "$35.00",
+      "material": "92% Rayon, 8% Spandex",
+      "fit": "Relaxed Leg with a Relaxed Fit",
+      "fabric": "2 x 2 Rib",
+      "type": "Pants",
+      "uuid": "0b2e461c-41e9-47c8-88bd-5bea5e04be53",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012058958",
+      "dpci": "349-01-2049",
+      "name": "Women's Asymmetric Side-Tie Mini Skort - A New Day™",
+      "price": "$35.00",
+      "material": "95% Polyester, 5% Spandex",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "184aeb54-5f04-4a1d-b7be-18c12fa03da6",
+      "colors": [
+        [
+          "Black Gingham Check",
+          "184aeb54-5f04-4a1d-b7be-18c12fa03da6",
+          "",
+          ""
+        ],
+        [
+          "Light Blue Gingham Check",
+          "8cc864f1-0c7c-43b9-986b-52c5ba66f549",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012092668",
+      "dpci": "349-01-2103",
+      "name": "Women's Relaxed Midi A-Line Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "74% Viscose, 21% Nylon, 5% Linen",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "a1058f75-b703-4294-9560-6c3e66e0aa2c",
+      "colors": [
+        [
+          "Black",
+          "dae3be1d-433f-4d5c-8a74-580e094f1406",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012092928",
+      "dpci": "349-01-2793",
+      "name": "Women's Super-High Rise Wide Leg Ankle Length Pull-On Pants - A New Day™",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Wide Leg with a Casual Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "8382d514-50ff-46db-9e4c-958349e2a72f",
+      "colors": [
+        [
+          "Black",
+          "8382d514-50ff-46db-9e4c-958349e2a72f",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012093752",
+      "dpci": "349-01-2133",
+      "name": "Women's Bow Tie Wrap Skort - A New Day™ Yellow",
+      "price": "$30.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Combination Bottoms",
+      "uuid": "3b11de72-7829-409f-9bf5-a56dbadfec89",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012093755",
+      "dpci": "349-01-2127",
+      "name": "Women's High-Rise Shiny Midi Pencil Wrap Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "62% Lyocell, 20% Acetate, 18% Nylon",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "a10731ee-b17e-4110-8657-427c64851b49",
+      "colors": [
+        [
+          "Black",
+          "ced81162-da9c-4dfc-b8bd-e70b3f5b07ae",
+          "",
+          ""
+        ],
+        [
+          "Olive Green",
+          "806b9d61-89a5-433a-8a82-a1dbe4c8a200",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012105210",
+      "dpci": "349-01-2145",
+      "name": "Women's Mid-Rise Drawstring Wide Leg Trousers - A New Day™",
+      "price": "$36.00",
+      "material": "50% Recycled Polyester, 50% Cotton",
+      "fit": "Wide Leg with a Regular Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "6ff87f4d-9f43-4864-87a6-8e7314aae7c8",
+      "colors": [
+        [
+          "Navy Blue Striped",
+          "21de643e-aaaf-49bf-b3cf-7bf15c9abb18",
+          "",
+          ""
+        ],
+        [
+          "Yellow Striped",
+          "d09d5e84-d3cc-4438-a6a4-05efa0071cc8",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012173543",
+      "dpci": "349-01-2169",
+      "name": "Women's High-Rise Welt Pocket Wide Leg Trousers - A New Day™",
+      "price": "$38.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Wide Leg with a Slim Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "fafd4f88-493b-4147-af8b-0058166db58b",
+      "colors": [
+        [
+          "Navy Blue",
+          "8447bc25-185a-4ec5-8cbc-a2a1b38a3f8f",
+          "",
+          ""
+        ],
+        [
+          "Olive Green",
+          "b5d6763e-161c-41ff-80ab-cd5e514062a8",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 10,
+      "sku": 20,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012247979",
+      "dpci": "349-01-2195",
+      "name": "Women's High-Rise Ankle Length Straight Leg Pull-On Pants - A New Day™",
+      "price": "$35.00",
+      "material": "98% Recycled Polyester, 2% Spandex",
+      "fit": "Straight Leg with a Relaxed Fit",
+      "fabric": "Jacquard Knit",
+      "type": "Pants",
+      "uuid": "a3c2ecfe-482e-4387-b180-1846e483fcca",
+      "colors": [
+        [
+          "Cream Striped",
+          "fdb54243-b9fc-42b2-b420-e36859521e29",
+          "",
+          ""
+        ],
+        [
+          "Green Striped",
+          "3dc327c4-2e2d-4f41-a853-c77f4ae97e3e",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012251180",
+      "dpci": "349-01-2201",
+      "name": "Women's High-Rise Eyelet Midi A-Line Skirt - A New Day™",
+      "price": "$30.00",
+      "material": "99% Recycled Polyester, 1% Spandex",
+      "fit": "Casual Fit",
+      "fabric": "Jersey",
+      "type": "Skirts",
+      "uuid": "de07587b-fef6-40ee-acf1-d06313a7db29",
+      "colors": [
+        [
+          "Black",
+          "de07587b-fef6-40ee-acf1-d06313a7db29",
+          "",
+          ""
+        ],
+        [
+          "White",
+          "92c74260-b170-46fd-b207-e132a382dc27",
+          "",
+          ""
+        ],
+        [
+          "Yellow",
+          "fbc04c0f-4953-4c19-8fb5-79090d771975",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012532782",
+      "dpci": "349-01-2231",
+      "name": "Women's Mid-Rise Flared Satin Capri Pants - A New Day™",
+      "price": "$35.00",
+      "material": "98% Polyester, 2% Spandex",
+      "fit": "Flare with a Standard Fit",
+      "fabric": "Satin",
+      "type": "Pants",
+      "uuid": "bbfb58cb-6776-4483-b307-c440379d6aaa",
+      "colors": [
+        [
+          "Cream Leopard Print",
+          "bbfb58cb-6776-4483-b307-c440379d6aaa",
+          "",
+          ""
+        ],
+        [
+          "Green",
+          "62c283fd-b8cf-4213-b014-72af0fe9a618",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012544058",
+      "dpci": "349-01-2267",
+      "name": "Women's High-Rise Linen Blend Tapered Pants - A New Day™",
+      "price": "$35.00",
+      "material": "55% Linen, 45% Rayon",
+      "fit": "Tapered Leg with a Casual Fit",
+      "fabric": "Linen",
+      "type": "Pants",
+      "uuid": "2ce28dd2-3cc9-4cc6-88f7-e8d3e570276d",
+      "colors": [
+        [
+          "Brown",
+          "2ce28dd2-3cc9-4cc6-88f7-e8d3e570276d",
+          "",
+          ""
+        ],
+        [
+          "Cream",
+          "df4ca923-6077-4665-b871-29021c5e421c",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "fec3707c-9e06-4b13-b223-38566bce6595",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012544076",
+      "dpci": "349-01-2285",
+      "name": "Women's High-Rise Linen Blend Pleated Pants - A New Day™",
+      "price": "$35.00",
+      "material": "55% Linen, 45% Rayon",
+      "fit": "Straight Leg with a Casual Fit",
+      "fabric": "Linen",
+      "type": "Pants",
+      "uuid": "03fa73ab-e0d4-4206-9060-e34bd634780d",
+      "colors": [
+        [
+          "Brown",
+          "03fa73ab-e0d4-4206-9060-e34bd634780d",
+          "",
+          ""
+        ],
+        [
+          "Cream",
+          "305205ce-1240-40da-890f-ecbe0faaaba0",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "7a2db0be-f786-470c-8729-98cad6f8e304",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012628228",
+      "dpci": "349-01-2321",
+      "name": "Women's High-Rise Barrel Leg Joggers - A New Day™",
+      "price": "$38.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Barrel Leg with a Regular Fit",
+      "fabric": "Woven, Twill",
+      "type": "Pants",
+      "uuid": "d0d4852e-692e-486d-b121-f044a5c0e1cd",
+      "colors": [
+        [
+          "Brown",
+          "d0d4852e-692e-486d-b121-f044a5c0e1cd",
+          "",
+          ""
+        ],
+        [
+          "Ivory",
+          "e1378022-3513-4590-be96-19619c87c310",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012628238",
+      "dpci": "349-01-2333",
+      "name": "Women's High-Waist Flare Pants - A New Day™",
+      "price": "$36.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Flare with a Slim Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "b4c538f7-bfd0-4112-ab7e-c040e36b358d",
+      "colors": [
+        [
+          "Navy Blue",
+          "b4c538f7-bfd0-4112-ab7e-c040e36b358d",
+          "",
+          ""
+        ],
+        [
+          "Olive Green",
+          "ec4548bf-b333-4bf9-9e7f-8bede73d5a2c",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 10,
+      "sku": 20,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012628239",
+      "dpci": "349-01-2291",
+      "name": "Women's High-Waist Front Pleated Midi A-Line Skirt - A New Day™",
+      "price": "$36.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Slim Fit",
+      "fabric": "Twill",
+      "type": "Skirts",
+      "uuid": "25497efc-3c8e-46de-8f17-0c126adeffc6",
+      "colors": [
+        [
+          "Brown",
+          "",
+          "",
+          "135,93,83"
+        ],
+        [
+          "Ivory",
+          "53b8fc0c-318f-4625-8a36-961f38ae1cdb",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 10,
+      "sku": 20,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012708738",
+      "dpci": "349-01-2343",
+      "name": "Women's High-Rise Balloon Pull-On Pants - A New Day™",
+      "price": "$35.00",
+      "material": "97% Recycled Polyester, 3% Spandex",
+      "fit": "Relaxed Leg with a Regular Fit",
+      "fabric": "Crepe",
+      "type": "Pants",
+      "uuid": "2e8faffb-0843-4d29-97ea-ac3e16388dfd",
+      "colors": [
+        [
+          "Black",
+          "2e8faffb-0843-4d29-97ea-ac3e16388dfd",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "14f61c5b-3101-4a20-b85a-ab8c56bcd127",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012708905",
+      "dpci": "349-01-2355",
+      "name": "Women's High-Rise Bermuda Shorts - A New Day™",
+      "price": "$25.00",
+      "material": "97% Recycled Polyester, 3% Spandex",
+      "fit": "Regular Fit",
+      "fabric": "Jersey",
+      "type": "Shorts",
+      "uuid": "c0c9e4fe-0825-4b17-90da-6452da9a60ea",
+      "colors": [
+        [
+          "Brown",
+          "c0c9e4fe-0825-4b17-90da-6452da9a60ea",
+          "",
+          ""
+        ],
+        [
+          "Tan",
+          "ee4f2397-acf4-46d8-8a21-968d1f2a370b",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012709715",
+      "dpci": "349-01-2367",
+      "name": "Women's Contrast Mesh Column Midi Skirt - A New Day™",
+      "price": "$34.00",
+      "material": "95% Polyester, 5% Spandex",
+      "fit": "Slim Fit",
+      "fabric": "Mesh",
+      "type": "Skirts",
+      "uuid": "20ebeb0b-ebba-40c4-ab8e-c0dcac38fadc",
+      "colors": [
+        [
+          "Black",
+          "20ebeb0b-ebba-40c4-ab8e-c0dcac38fadc",
+          "",
+          ""
+        ],
+        [
+          "Green Check",
+          "f13453f9-4b29-41d7-ac9b-493f171b7a19",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012760597",
+      "dpci": "349-01-2403",
+      "name": "Women's Mid-Rise Drawstring Waist Tailored Straight Leg Trousers - A New Day™",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Straight Leg with a Regular Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "f5d29966-5b25-4485-a70e-24f14eec54c0",
+      "colors": [
+        [
+          "Khaki",
+          "3bb1fcc6-50e4-4ad5-a73b-9c480980a73e",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "ae8b99f6-6a91-4877-aec3-a0507e80f2c6",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012760610",
+      "dpci": "349-01-2397",
+      "name": "Women's High-Rise Straight Leg Tailored Cropped Trousers - A New Day™",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Straight Leg with a Regular Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "f1b4828c-261a-484c-a73d-2237d115a04b",
+      "colors": [
+        [
+          "Dark Blue",
+          "f1b4828c-261a-484c-a73d-2237d115a04b",
+          "",
+          ""
+        ],
+        [
+          "Oatmeal",
+          "74770275-9678-44b0-b9b2-2a7c0e665398",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012760630",
+      "dpci": "349-01-2385",
+      "name": "Women's Side Slit Detail Maxi Skirt - A New Day™",
+      "price": "$38.00",
+      "material": "85% Rayon, 15% Nylon",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "92319465-34da-4414-8b55-a4b850b2eca3",
+      "colors": [
+        [
+          "Brown",
+          "b4148c04-8d9c-4ce1-b875-3f152d2674fe",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "ff545cec-f210-4065-b65f-3131c37a4192",
+          "",
+          ""
+        ],
+        [
+          "Wine Red",
+          "f5d2f104-d6d6-4639-9012-3fe2b60496dc",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012990554",
+      "dpci": "349-01-2433",
+      "name": "Women's Wide Leg Pull-On Pants - A New Day™",
+      "price": "$30.00",
+      "material": "98% Recycled Polyester, 2% Spandex",
+      "fit": "Wide Leg with a Casual Fit",
+      "fabric": "Jersey",
+      "type": "Pants",
+      "uuid": "59459a5f-d749-422f-9f8e-51bdc07250b7",
+      "colors": [
+        [
+          "Black",
+          "59459a5f-d749-422f-9f8e-51bdc07250b7",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "fbd4d230-2687-4169-8ae9-aff4ec4db1a4",
+          "",
+          ""
+        ],
+        [
+          "Green",
+          "33600f13-73ef-4494-b643-79e8a50551e4",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "62d02f6f-928f-4715-be68-f622afa62530",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 4,
+      "nsize": 6,
+      "sku": 24,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1012991101",
+      "dpci": "349-01-2421",
+      "name": "Women's Midi Skirt - A New Day™ Cream Polka Dots",
+      "price": "$36.00",
+      "material": "60% Cotton, 40% Rayon",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "f66aba89-dd87-4a48-b665-6de99175c5b5",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013022633",
+      "dpci": "349-01-2451",
+      "name": "Women's Mid-Rise Mesh Column Maxi Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "95% Polyester, 5% Spandex",
+      "fit": "Regular Fit",
+      "fabric": "Mesh",
+      "type": "Skirts",
+      "uuid": "67198b38-edde-432f-bcd7-e32107b1c869",
+      "colors": [
+        [
+          "Black Polka Dots",
+          "67198b38-edde-432f-bcd7-e32107b1c869",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "ff51686b-cf23-4cdb-b729-a7c7c4a1b7a2",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013118046",
+      "dpci": "349-01-2463",
+      "name": "Women's Low-Rise Drawcord Woven Barrel Leg Capri Pants - A New Day™",
+      "price": "$42.00",
+      "material": "45% Rayon, 43% Lyocell, 11% Nylon, 1% Other Fibers",
+      "fit": "Barrel Leg with a Relaxed Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "dfb37096-5bb2-44c6-923b-8e2e4832fcf7",
+      "colors": [
+        [
+          "Black",
+          "5607329c-b5ed-4adf-af31-6b230ed7ec5c",
+          "",
+          ""
+        ],
+        [
+          "Light Blue",
+          "c41de864-b940-4ee5-8764-bc136e55da6e",
+          "",
+          ""
+        ],
+        [
+          "Olive Green",
+          "dabf46e5-8e66-420c-981b-9a81d3df34ed",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013120136",
+      "dpci": "349-01-2523",
+      "name": "Women's Mid-Rise Wide Leg Pintucked Pique Pull-On Pants - A New Day™",
+      "price": "$36.00",
+      "material": "100% Polyester",
+      "fit": "Wide Leg with a Relaxed Fit",
+      "fabric": "Pique",
+      "type": "Pants",
+      "uuid": "61a6a8f0-10c6-4d04-b5f6-b3e5e0e46599",
+      "colors": [
+        [
+          "Black",
+          "61a6a8f0-10c6-4d04-b5f6-b3e5e0e46599",
+          "",
+          ""
+        ],
+        [
+          "Gray",
+          "96a0349f-b927-45c9-9da9-fc83fe8449f7",
+          "",
+          ""
+        ],
+        [
+          "Rust",
+          "4f6ff5ad-0125-4577-8132-6bdc4d3c5bee",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013206088",
+      "dpci": "349-01-2541",
+      "name": "Women's Sheen Curved Wide Leg Pants - A New Day™",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Wide Leg with a Casual Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "63d853ab-5672-42f8-96a5-301f335b1a52",
+      "colors": [
+        [
+          "Black",
+          "63d853ab-5672-42f8-96a5-301f335b1a52",
+          "",
+          ""
+        ],
+        [
+          "Pink",
+          "19bb5c45-c823-4648-a33a-152aa50f5de8",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013206870",
+      "dpci": "349-01-2553",
+      "name": "Women's High-Rise Yoke Midi A-Line Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "80% Cotton, 20% Recycled Cotton",
+      "fit": "Classic Fit",
+      "fabric": "Poplin",
+      "type": "Skirts",
+      "uuid": "b59c6764-51d5-4486-adca-bc12242cf837",
+      "colors": [
+        [
+          "Black Floral",
+          "f25e5121-5add-4f90-baaa-e850bb22bc4b",
+          "",
+          ""
+        ],
+        [
+          "Brown Polka Dots",
+          "b08669c9-2477-4f42-94d7-aa68f0ab6a52",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013223243",
+      "dpci": "349-01-2571",
+      "name": "Women's High-Rise A-Line Skirt - A New Day™ Black",
+      "price": "$30.00",
+      "material": "95% Nylon, 5% Spandex",
+      "fit": "Relaxed Fit",
+      "fabric": "Jersey",
+      "type": "Skirts",
+      "uuid": "114f169d-46cd-4496-a357-bf0bbbaffe20",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013223258",
+      "dpci": "349-01-2565",
+      "name": "Women's High-Rise Bodycon Skirt - A New Day™",
+      "price": "$30.00",
+      "material": "57% Cotton, 38% Recycled Polyester, 5% Spandex",
+      "fit": "Slim Fit",
+      "fabric": "Variegated Rib",
+      "type": "Skirts",
+      "uuid": "bad7e2d4-0917-4dc3-be5e-ff392041f573",
+      "colors": [
+        [
+          "Brown",
+          "b2d98a73-7176-42ee-a569-194bd3c3fff2",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "069073c7-07d3-4f41-89aa-51afae62083e",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013228214",
+      "dpci": "349-01-2599",
+      "name": "Women's High-Rise Drawstring Elastic Waist Wide Cuff Tapered Leg Joggers - A New Day™",
+      "price": "$38.00",
+      "material": "100% Polyester",
+      "fit": "Tapered Leg with a Regular Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "c58d56c2-6c02-4f61-aa9d-4b5e7634d753",
+      "colors": [
+        [
+          "Mauve Brown",
+          "02b3e23c-5945-41de-a6ef-07cdc9d1ceb1",
+          "",
+          ""
+        ],
+        [
+          "Olive Green",
+          "339feca9-4658-43dd-aff9-a95d0c10dcbf",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013228215",
+      "dpci": "349-01-9150",
+      "name": "Women's High-Rise Flare Trousers - A New Day™",
+      "price": "$40.00",
+      "material": "71% Rayon, 25% Polyester, 4% Spandex",
+      "fit": "Flare with a Slim Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "14865784-36a9-4556-8915-b2d8317843b3",
+      "colors": [
+        [
+          "Black/White Striped",
+          "14865784-36a9-4556-8915-b2d8317843b3",
+          "",
+          ""
+        ],
+        [
+          "White Plaid",
+          "ff56172e-3eeb-4c40-8ce1-0eed0191e902",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 10,
+      "sku": 20,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013228217",
+      "dpci": "349-01-2577",
+      "name": "Women's Side-Button Front Slit Midi Skirt - A New Day™",
+      "price": "$40.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Slim Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "214d072c-c1c3-444a-9981-4358d9603b00",
+      "colors": [
+        [
+          "Black",
+          "f5a6b9ad-273d-4f2c-b26b-5b68a52591db",
+          "",
+          ""
+        ],
+        [
+          "Camel",
+          "8777d604-57bd-4a34-ba64-23973cc704e3",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013228271",
+      "dpci": "349-01-2605",
+      "name": "Women's Low-Rise Double Button Curved Cropped Slim Straight Leg Pants - A New Day™",
+      "price": "$40.00",
+      "material": "100% Polyester",
+      "fit": "Slim Straight with a Slim Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "031761fe-f696-43e6-b796-051b539c23fe",
+      "colors": [
+        [
+          "Mauve Brown",
+          "031761fe-f696-43e6-b796-051b539c23fe",
+          "",
+          ""
+        ],
+        [
+          "Olive Green",
+          "6e832632-dffa-4577-b19f-3089d2648a03",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 10,
+      "sku": 20,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013228273",
+      "dpci": "349-01-2615",
+      "name": "Women's Vertical Split Pleated Satin Midi Skirt - A New Day™",
+      "price": "$36.00",
+      "material": "97% Recycled Polyester, 3% Spandex",
+      "fit": "Slim Fit",
+      "fabric": "Satin",
+      "type": "Skirts",
+      "uuid": "db39b95d-11a3-4762-8513-5396ba99f52f",
+      "colors": [
+        [
+          "Black",
+          "db39b95d-11a3-4762-8513-5396ba99f52f",
+          "",
+          ""
+        ],
+        [
+          "Camel",
+          "b32af4f5-a61d-4836-b177-428a1bb07c16",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013274176",
+      "dpci": "349-01-2645",
+      "name": "Women's Barrel Leg Pants - A New Day™",
+      "price": "$35.00",
+      "material": "93% Recycled Polyester, 7% Nylon",
+      "fit": "Barrel Leg with a Relaxed Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "f3868349-81cd-4da0-a4bf-9539c3777a74",
+      "colors": [
+        [
+          "Khaki",
+          "57b673be-6d13-481a-9f6d-ad55ed602f40",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013274186",
+      "dpci": "349-01-2627",
+      "name": "Women's Mid-Rise Midi A-Line Skirt - A New Day™",
+      "price": "$38.00",
+      "material": "56% Recycled Polyester, 30% Rayon, 9% Linen, 5% Cotton",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "0dc67c51-9893-4c61-bb21-9ba6954f3b5d",
+      "colors": [
+        [
+          "Dark Blue",
+          "a0ada0ec-e68b-48a6-83b9-ae8f7f165a19",
+          "",
+          ""
+        ],
+        [
+          "Light Blue",
+          "5a74b572-4c68-48a7-a643-b58b10b7f695",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013274414",
+      "dpci": "349-01-2633",
+      "name": "Women's High-Rise Stretchy Knit Slim Leg Capri Pants - A New Day™ Black",
+      "price": "$36.00",
+      "material": "55% Rayon, 38% Nylon, 7% Spandex",
+      "fit": "Slim Leg with a Slim Fit",
+      "fabric": "Knit",
+      "type": "Pants",
+      "uuid": "2de749ec-514b-475b-ad5e-4472d5629c63",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013580974",
+      "dpci": "349-01-2675",
+      "name": "Women's High-Rise Lace Midi Asymmetrical Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "97% Recycled Nylon, 3% Spandex",
+      "fit": "Classic Fit",
+      "fabric": "Lace",
+      "type": "Skirts",
+      "uuid": "d0264dca-17e0-41a2-a618-6975fc1d9d8a",
+      "colors": [
+        [
+          "Black",
+          "51d98652-ee2a-4796-8248-84b4a94785b2",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "ce647946-018c-4c79-8af1-bfb7a8658f30",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013581068",
+      "dpci": "349-01-2663",
+      "name": "Women's Mid-Rise Faux Suede Trouser Shorts - A New Day™",
+      "price": "$40.00",
+      "material": "94% Recycled Polyester, 6% Spandex",
+      "fit": "Relaxed Fit",
+      "fabric": "Faux Suede",
+      "type": "Shorts",
+      "uuid": "2b50954a-c9c8-4e42-9d04-6c3324874c9f",
+      "colors": [
+        [
+          "Chocolate",
+          "847a807c-5d67-4b2c-a6b9-fc37b2893377",
+          "",
+          ""
+        ],
+        [
+          "Olive Green",
+          "323f4aeb-687f-4f66-93fa-99dbb0281043",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013638360",
+      "dpci": "349-01-2900",
+      "name": "Women's Sheer Overlay Midi Skirt - A New Day™",
+      "price": "$30.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "311a9f92-29e8-434c-b90a-3594d84041fb",
+      "colors": [
+        [
+          "Black",
+          "311a9f92-29e8-434c-b90a-3594d84041fb",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "768f6e2d-f13b-401a-bb86-72918805482e",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013638409",
+      "dpci": "349-01-6497",
+      "name": "Women's Mid-Rise Rib-Knit Flared Pants - A New Day™",
+      "price": "$28.00",
+      "material": "97% Recycled Polyester, 3% Spandex",
+      "fit": "Flare with a Regular Fit",
+      "fabric": "Jersey",
+      "type": "Pants",
+      "uuid": "7c693cb2-15bf-4464-8be0-f6b131ca2fb3",
+      "colors": [
+        [
+          "Black",
+          "7c693cb2-15bf-4464-8be0-f6b131ca2fb3",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "ca0b4395-7dbe-4a66-947c-600a669d0e91",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "1d394a97-b9c7-4497-be43-e9a2f043c9d4",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013638514",
+      "dpci": "349-01-8603",
+      "name": "Women's Gathered Midi A-Line Skirt - A New Day™",
+      "price": "$30.00",
+      "material": "90% Rayon, 10% Nylon",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "2758cda3-03d0-44f3-9e8a-852cbbae6ebe",
+      "colors": [
+        [
+          "Dark Red",
+          "2758cda3-03d0-44f3-9e8a-852cbbae6ebe",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "ac92b096-d7b4-45c6-bc88-b466945fd8b8",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013638529",
+      "dpci": "349-01-2911",
+      "name": "Women's Contrast Side Stripe Mini Skirt - A New Day™ White Check",
+      "price": "$30.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "9acbdaa5-fc57-49ca-84dc-51e031275aec",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1013638531",
+      "dpci": "349-01-6174",
+      "name": "Women's Midi Wrap Skirt - A New Day™ Cream Zebra Striped",
+      "price": "$35.00",
+      "material": "77% Rayon, 20% Nylon, 3% Spandex",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "f732da7c-d769-4d1d-abb5-0f3e61dc0373",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014363368",
+      "dpci": "349-01-2739",
+      "name": "Women's High-Rise Button-Front Tab Barrel Leg Pants - A New Day™",
+      "price": "$38.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Barrel Leg with a Regular Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "948456a1-1155-4698-ac2a-868e579fa0cb",
+      "colors": [
+        [
+          "Black",
+          "361d6082-f1bc-4e7b-97b3-be4928cc1e50",
+          "",
+          ""
+        ],
+        [
+          "Khaki",
+          "",
+          "",
+          "201,179,155"
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014363746",
+      "dpci": "349-01-2745",
+      "name": "Women's High-Rise Front Pleated Barrel Leg Pants - A New Day™",
+      "price": "$36.00",
+      "material": "93% Recycled Polyester, 7% Nylon",
+      "fit": "Barrel Leg with a Relaxed Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "fd794058-d241-4e7d-9423-2ef40cba496a",
+      "colors": [
+        [
+          "Black",
+          "fd794058-d241-4e7d-9423-2ef40cba496a",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "25175887-64a5-45db-94f0-cd68e41cb43f",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014363784",
+      "dpci": "349-01-2781",
+      "name": "Women's High-Rise Tie-Waist Midi A-Line Skirt - A New Day™",
+      "price": "$38.00",
+      "material": "56% Recycled Polyester, 30% Rayon, 9% Linen, 5% Cotton",
+      "fit": "Regular Fit",
+      "fabric": "Non-Woven Fabric",
+      "type": "Skirts",
+      "uuid": "5ad1a6fa-c6fb-4310-af70-23b4df437d38",
+      "colors": [
+        [
+          "Black",
+          "b1914b12-424f-4496-b8c6-b34ebc14eecb",
+          "",
+          ""
+        ],
+        [
+          "Cream",
+          "f961c5db-2063-4b03-8e50-b1b2f7497881",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014363817",
+      "dpci": "349-01-2721",
+      "name": "Women's High-Rise Ankle Length Chiffon Balloon Pants - A New Day™ Black Polka Dots",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Relaxed Leg with a Relaxed Fit",
+      "fabric": "Woven, Chiffon",
+      "type": "Pants",
+      "uuid": "61a4e97b-929d-41e1-a08e-b31f0b849735",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014363849",
+      "dpci": "349-01-2757",
+      "name": "Women's Woven Asymmetrical Midi A-Line Skirt - A New Day™ Brown Polka Dots",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "4acf440f-6666-4ee1-8cb0-a97600016510",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014364024",
+      "dpci": "349-01-2769",
+      "name": "Women's Seaming Detail Midi A-Line Skirt - A New Day™ Brown",
+      "price": "$34.00",
+      "material": "93% Recycled Polyester, 7% Nylon",
+      "fit": "Regular Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "e3759058-9e17-4f43-a760-a6182299f2f6",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014364038",
+      "dpci": "349-01-2733",
+      "name": "Women's High-Rise Side Stripe Wide Leg Pants - A New Day™",
+      "price": "$36.00",
+      "material": "93% Recycled Polyester, 7% Nylon",
+      "fit": "Wide Leg with a Casual Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "aed36697-4163-4f22-97ba-f17d2f4bddc2",
+      "colors": [
+        [
+          "Mustard Yellow",
+          "040a87a7-af08-469c-9886-097be5aa99cd",
+          "",
+          ""
+        ],
+        [
+          "Dark Navy Blue",
+          "92c2a0f9-7083-4639-90bf-2d4732f6be34",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014364078",
+      "dpci": "349-01-2775",
+      "name": "Women's High-Rise Wrap Detail Wide Leg Pants - A New Day™",
+      "price": "$36.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Wide Leg with a Casual Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "c7b29580-41ca-4078-818e-ac3167a2d332",
+      "colors": [
+        [
+          "Black",
+          "c7b29580-41ca-4078-818e-ac3167a2d332",
+          "",
+          ""
+        ],
+        [
+          "Off-White",
+          "ae65c412-2ecf-435f-9e6f-6237396d2361",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014390347",
+      "dpci": "349-01-2863",
+      "name": "Women's Faux Leather Midi Wrap Skirt - A New Day™",
+      "price": "$45.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Slim Fit",
+      "fabric": "Faux Leather",
+      "type": "Skirts",
+      "uuid": "9b297289-161f-43ad-a541-178957204d53",
+      "colors": [
+        [
+          "Berry Red",
+          "bcc01c98-22fb-4796-912b-4e9049212af8",
+          "",
+          ""
+        ],
+        [
+          "Black",
+          "879928ed-d39a-4c81-94b6-5c8b2ef09fe5",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014390348",
+      "dpci": "349-01-2857",
+      "name": "Women's High-Rise Dual Flap Pocket Mini A-Line Skirt - A New Day™",
+      "price": "$40.00",
+      "material": "86% Recycled Polyester, 10% Rayon, 4% Spandex",
+      "fit": "Slim Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "0a6a9f8a-f53f-477b-86b9-2928b8121246",
+      "colors": [
+        [
+          "Brown",
+          "be50101e-a650-49f6-96e4-e9010fb68bca",
+          "",
+          ""
+        ],
+        [
+          "Gray",
+          "f82ece9d-b4e3-478e-be26-6618f5cfe0a0",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014390350",
+      "dpci": "349-01-2821",
+      "name": "Women's High-Rise Faux Leather Barrel Leg Cropped Trousers - A New Day™",
+      "price": "$45.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Barrel Leg with a Regular Fit",
+      "fabric": "Knit",
+      "type": "Pants",
+      "uuid": "a76cbf64-21fa-45a5-a2db-77f0bcd1eeb0",
+      "colors": [
+        [
+          "Black",
+          "ded27a64-4dc8-4e43-96b5-30508c923e32",
+          "",
+          ""
+        ],
+        [
+          "Dark Burgundy",
+          "b543d5ca-d224-4d08-8046-fc80bde5bb12",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014390352",
+      "dpci": "349-01-2827",
+      "name": "Women's High-Rise Front Patch Pocket Skinny Flared Trousers - A New Day™",
+      "price": "$40.00",
+      "material": "96% Recycled Polyester, 4% Spandex",
+      "fit": "Flare with a Compression Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "0f54a2f4-c529-4c1d-b0de-9e18b832ca90",
+      "colors": [
+        [
+          "Black Plaid",
+          "3f67640d-5e91-4c4c-8242-efa4b37d0647",
+          "",
+          ""
+        ],
+        [
+          "Brown Plaid",
+          "5d6364ce-84ad-49cd-a97e-f3114a86b898",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 10,
+      "sku": 20,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014390353",
+      "dpci": "349-01-2805",
+      "name": "Women's High-Rise Pleated Barrel Leg Ankle Length Pants - A New Day™",
+      "price": "$45.00",
+      "material": "86% Recycled Polyester, 10% Rayon, 4% Spandex",
+      "fit": "Barrel Leg with a Slim Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "e9dea574-7c1e-461c-acb7-4fbd90fb031e",
+      "colors": [
+        [
+          "Brown",
+          "eafc296a-4dce-46dd-aa85-d9c9a0f83d3d",
+          "",
+          ""
+        ],
+        [
+          "Gray",
+          "d8bc644f-67d7-45d7-bd41-be28e9dcf6a3",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014521229",
+      "dpci": "349-01-7965",
+      "name": "Women's Mid-Rise Barrel Leg Sweatpants - A New Day™",
+      "price": "$30.00",
+      "material": "40% Recycled Polyester, 37% Cotton, 23% Recycled Cotton",
+      "fit": "Barrel Leg with a Relaxed Fit",
+      "fabric": "Fleece",
+      "type": "Pants",
+      "uuid": "c52d7d33-92eb-420f-81e0-6af87d15d772",
+      "colors": [
+        [
+          "Heather Gray",
+          "c52d7d33-92eb-420f-81e0-6af87d15d772",
+          "",
+          ""
+        ],
+        [
+          "Chocolate",
+          "6648f8dc-dc24-4c75-bdb8-e0bae251b20d",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014522904",
+      "dpci": "349-01-2881",
+      "name": "Women's High-Rise Linen Blend Relaxed Wide Leg Pants - A New Day™",
+      "price": "$40.00",
+      "material": "55% Linen, 45% Rayon",
+      "fit": "Wide Leg with a Relaxed Fit",
+      "fabric": "Linen",
+      "type": "Pants",
+      "uuid": "2f21af84-efe9-49b9-ae72-f9a624922c3a",
+      "colors": [
+        [
+          "Black",
+          "8b340b39-bb93-4fb5-a6e8-78cb105899c1",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "798a896d-b8c9-43a2-8615-370c26930602",
+          "",
+          ""
+        ],
+        [
+          "Cream",
+          "015e0061-0640-45db-8c3a-9ad7163dc6e4",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "c71a4705-f473-4f86-a546-3d5ad8218d59",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 4,
+      "nsize": 6,
+      "sku": 24,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014562327",
+      "dpci": "349-01-2944",
+      "name": "Women's Jacquard Satin Midi Skirt - A New Day™",
+      "price": "$30.00",
+      "material": "97% Recycled Polyester, 3% Spandex",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "05041337-8548-4a77-8b6c-1f8c2ebed74f",
+      "colors": [
+        [
+          "Brown",
+          "7dd16751-8c3b-4227-8bec-8da1e82a911e",
+          "",
+          ""
+        ],
+        [
+          "Red",
+          "5068f1d8-1fb0-4aa6-b0cf-a62cdba5f214",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014562730",
+      "dpci": "349-01-2938",
+      "name": "Women's Lace Trim Straight Leg Satin Ankle Length Pull-On Pants - A New Day™",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Straight Leg with a Regular Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "4a416e96-a081-4efa-a185-675c0a4b63d0",
+      "colors": [
+        [
+          "Black",
+          "4a416e96-a081-4efa-a185-675c0a4b63d0",
+          "",
+          ""
+        ],
+        [
+          "Brown Polka Dots",
+          "180fa465-2504-44cd-886d-7fb01f6d45d4",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014562732",
+      "dpci": "349-01-2953",
+      "name": "Women's Elasticated Waist Straight Leg Ankle Length Pull-On Pants - A New Day™ Black",
+      "price": "$40.00",
+      "material": "100% Polyurethane",
+      "fit": "Barrel Leg with a Relaxed Fit",
+      "fabric": "Knit",
+      "type": "Pants",
+      "uuid": "9e7486e3-1e58-4950-836e-f36f95d2b956",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014562755",
+      "dpci": "349-01-2918",
+      "name": "Women's Velvet Wide Leg Track Pants - A New Day™",
+      "price": "$35.00",
+      "material": "95% Recycled Polyester, 5% Spandex",
+      "fit": "Wide Leg with a Casual Fit",
+      "fabric": "Jersey",
+      "type": "Pants",
+      "uuid": "85cc2989-1973-4081-9b48-0f4178cfce10",
+      "colors": [
+        [
+          "Black",
+          "85cc2989-1973-4081-9b48-0f4178cfce10",
+          "",
+          ""
+        ],
+        [
+          "Wine Red",
+          "1eaf44e4-d482-4583-adc1-003801e325ca",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014562756",
+      "dpci": "349-01-2901",
+      "name": "Women's Low-Rise Midi Wrap Skirt - A New Day™ Brown",
+      "price": "$35.00",
+      "material": "90% Recycled Polyester, 10% Spandex",
+      "fit": "Casual Fit",
+      "fabric": "Jersey",
+      "type": "Skirts",
+      "uuid": "6586d22d-ae70-43ab-aafd-59f8c4fbbbaa",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014970953",
+      "dpci": "349-01-3130",
+      "name": "Women's High-Rise Quilted Mini A-Line Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Slim Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "02f021c9-83f2-4d5b-a777-e8bce189a39c",
+      "colors": [
+        [
+          "Beige",
+          "b4d98855-d0fc-493b-a1a1-58c17e8dfb29",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "",
+          "",
+          "76,57,52"
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014971449",
+      "dpci": "349-01-3100",
+      "name": "Women's High-Rise Slim Fit Velvet Flare Pants - A New Day™",
+      "price": "$43.00",
+      "material": "92% Recycled Polyester, 8% Spandex",
+      "fit": "Flare with a Slim Fit",
+      "fabric": "Knit, Velvet",
+      "type": "Pants",
+      "uuid": "73b3ac81-6ede-4993-9b50-dfddfedc6027",
+      "colors": [
+        [
+          "Brown",
+          "9755e430-1ee3-4ea0-b40b-6e600c192351",
+          "",
+          ""
+        ],
+        [
+          "Burgundy",
+          "",
+          "",
+          "84,20,38"
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 10,
+      "sku": 20,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014971475",
+      "dpci": "349-01-3120",
+      "name": "Women's High-Rise Welt Pocket Slim Fit Barrel Leg Pants - A New Day™",
+      "price": "$40.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Barrel Leg with a Slim Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "3180bdf6-21a8-421a-9529-10bbaf176421",
+      "colors": [
+        [
+          "Khaki",
+          "3180bdf6-21a8-421a-9529-10bbaf176421",
+          "",
+          ""
+        ],
+        [
+          "Plum Purple",
+          "81371299-a306-4658-84a1-e5bac8e65996",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 10,
+      "sku": 20,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014978581",
+      "dpci": "349-01-3060",
+      "name": "Women's Corduroy Midi A-Line Skirt - A New Day™",
+      "price": "$36.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Regular Fit",
+      "fabric": "Knit, Corduroy",
+      "type": "Skirts",
+      "uuid": "f4864639-821f-4337-acbe-9558207af733",
+      "colors": [
+        [
+          "Burgundy",
+          "524b427a-d990-48fe-b7fa-babeae0bb0bd",
+          "",
+          ""
+        ],
+        [
+          "Olive Green",
+          "c1bbb473-a775-4b0b-b8ab-5d029ba91cca",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014978590",
+      "dpci": "349-01-2971",
+      "name": "Women's Midi Asymmetrical Hem Skirt - A New Day™",
+      "price": "$36.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "2f40c128-2e96-4ba7-beb1-5aad1121fa60",
+      "colors": [
+        [
+          "Brown Leopard Print",
+          "2f40c128-2e96-4ba7-beb1-5aad1121fa60",
+          "",
+          ""
+        ],
+        [
+          "Burgundy",
+          "1bc20b22-57ff-47e2-97b4-1535fe94b6c8",
+          "",
+          ""
+        ],
+        [
+          "Navy Blue",
+          "62f83756-a965-467f-89f3-c521d42227be",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014978593",
+      "dpci": "349-01-3084",
+      "name": "Women's High-Rise Straight Leg Ankle Trousers - A New Day™ Olive Green Plaid",
+      "price": "$42.00",
+      "material": "98% Recycled Polyester, 2% Spandex",
+      "fit": "Straight Leg with a Regular Fit",
+      "fabric": "Woven",
+      "type": "Pants",
+      "uuid": "11eb26bd-d8b8-4076-a9d3-488aac49cb52",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014978656",
+      "dpci": "349-01-2983",
+      "name": "Women's Mid-Rise Satin Trousers - A New Day™",
+      "price": "$36.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Wide Leg with a Casual Fit",
+      "fabric": "Woven, Satin",
+      "type": "Pants",
+      "uuid": "54f604f7-9aa7-4b37-94fa-7e116d5e33bb",
+      "colors": [
+        [
+          "Black",
+          "54f604f7-9aa7-4b37-94fa-7e116d5e33bb",
+          "",
+          ""
+        ],
+        [
+          "Green",
+          "be1bddd6-a355-4aed-b42c-890ebef307e7",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014978657",
+      "dpci": "349-01-3019",
+      "name": "Women's Mid-Rise Velvet Pants - A New Day™ Dark Brown",
+      "price": "$43.00",
+      "material": "95% Recycled Polyester, 5% Spandex",
+      "fit": "Wide Leg with a Casual Fit",
+      "fabric": "Knit, Velvet",
+      "type": "Pants",
+      "uuid": "d958fd6b-a421-430a-86dd-b905049fcf5a",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014978694",
+      "dpci": "349-01-2959",
+      "name": "Women's Velvet Mini A-Line Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "95% Recycled Polyester, 5% Spandex",
+      "fit": "Casual Fit",
+      "fabric": "Knit, Velvet",
+      "type": "Skirts",
+      "uuid": "56fc3aea-0946-4438-b1cb-a58c8c66dcd9",
+      "colors": [
+        [
+          "Black",
+          "56fc3aea-0946-4438-b1cb-a58c8c66dcd9",
+          "",
+          ""
+        ],
+        [
+          "Burgundy",
+          "99141fdd-c7c3-439f-be03-bd304980c34a",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014979017",
+      "dpci": "349-01-2965",
+      "name": "Women's Subtle Shine Midi A-Line Skirt - A New Day™",
+      "price": "$38.00",
+      "material": "80% Lyocell, 14% Nylon, 6% Acetate",
+      "fit": "Casual Fit",
+      "fabric": "Woven",
+      "type": "Skirts",
+      "uuid": "f306edb6-a891-4bcb-be92-6441d67d891c",
+      "colors": [
+        [
+          "Black",
+          "f306edb6-a891-4bcb-be92-6441d67d891c",
+          "",
+          ""
+        ],
+        [
+          "Red",
+          "cb056894-6813-489a-b708-924bfa089acf",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014979018",
+      "dpci": "349-01-2989",
+      "name": "Women's Knit Midi A-Line Skirt - A New Day™ Black",
+      "price": "$36.00",
+      "material": "55% Rayon, 38% Nylon, 7% Spandex",
+      "fit": "Slim Fit",
+      "fabric": "Knit",
+      "type": "Skirts",
+      "uuid": "724a5b42-7916-4493-b43b-dc262b536ae6",
+      "colors": [
+        [
+          "(single)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 1,
+      "nsize": 6,
+      "sku": 6,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014979019",
+      "dpci": "349-01-3013",
+      "name": "Women's Ruffled Chiffon Maxi A-Line Skirt - A New Day™",
+      "price": "$35.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Casual Fit",
+      "fabric": "Woven, Chiffon",
+      "type": "Skirts",
+      "uuid": "9c63da4c-d944-43d5-98fa-d553ba6b9df5",
+      "colors": [
+        [
+          "Brown Polka Dots",
+          "5f0e660b-126a-4aa0-8a82-3baea4ccf702",
+          "",
+          ""
+        ],
+        [
+          "Burgundy",
+          "a429ec0d-a471-47a2-aa2c-4a65043c33e5",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014979404",
+      "dpci": "349-01-3078",
+      "name": "Women's Textured Satin Midi A-Line Skirt - A New Day™",
+      "price": "$36.00",
+      "material": "100% Recycled Polyester",
+      "fit": "Slim Fit",
+      "fabric": "Woven, Satin",
+      "type": "Skirts",
+      "uuid": "00158fc1-1393-45b7-ac46-236ddcc4d79d",
+      "colors": [
+        [
+          "Bronze",
+          "00158fc1-1393-45b7-ac46-236ddcc4d79d",
+          "",
+          ""
+        ],
+        [
+          "Green",
+          "a9a8b5ab-4dcc-42bb-9975-9c68aea5467a",
+          "",
+          ""
+        ],
+        [
+          "Pink",
+          "b0ded00d-5a7f-49cd-8f93-8a36eb4cce79",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 3,
+      "nsize": 6,
+      "sku": 18,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    },
+    {
+      "aid": "1014979604",
+      "dpci": "349-01-3066",
+      "name": "Women's Faux Suede Midi A-Line Skirt - A New Day™",
+      "price": "$40.00",
+      "material": "96% Recycled Polyester, 4% Spandex",
+      "fit": "Regular Fit",
+      "fabric": "Faux Suede, Knit",
+      "type": "Skirts",
+      "uuid": "5e0e6abe-0971-4acc-90df-c1142db7c238",
+      "colors": [
+        [
+          "Black",
+          "5e0e6abe-0971-4acc-90df-c1142db7c238",
+          "",
+          ""
+        ],
+        [
+          "Brown",
+          "89b020bb-4636-4b9b-b2a6-72b4955ba2b6",
+          "",
+          ""
+        ]
+      ],
+      "ncolor": 2,
+      "nsize": 6,
+      "sku": 12,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "status": "ACTIVE"
+    }
+  ]
+}
