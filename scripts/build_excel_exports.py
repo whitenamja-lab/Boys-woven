@@ -9,7 +9,7 @@ from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 ROOT=Path(__file__).resolve().parents[1]
 LEGACY={'76':'bigboys','32-205':'biggirls','33':'toddlerboys','31':'toddlergirls'}
-NEW=['18','46','38','328']
+NEW=['18','46','38','328','349']
 UUID=re.compile(r'^[a-fA-F0-9-]{36}$')
 CACHE={}
 OFFLINE=False
@@ -61,6 +61,8 @@ def newer(dept):
             date=json.loads(z.read('BASELINE_MANIFEST.json'))['departments'][dept]
             prefix=f'dept-{dept}/'; data=json.loads(z.read(prefix+f'pdp_baseline_{date}.json')); prices=json.loads(z.read(prefix+f'grid_prices_{date}.json'))
             rows=[dict(r,price=prices.get(a,r.get('price')),status='ACTIVE') for a,r in data.items() if str(r.get('dpci','')).startswith(dept.zfill(3)+'-') and not r.get('bot')]
+    if dept=='349':
+        if any(not re.fullmatch(r'349-01-\d{4}',str(r.get('dpci',''))) for r in rows): raise ValueError('D349-01 scope violation')
     for r in rows:
         r['date']=date; r['uuid']=r.get('uuid') or r.get('img'); r['type']=r.get('type') or r.get('item_type'); r['nsize']=r.get('nsize',r.get('sizes')); r['sku']=r.get('sku',r.get('skus'))
     if not rows: raise ValueError(f'Empty D{dept}')
@@ -167,7 +169,7 @@ def buyer_workbook(path, dept, date, rows):
 def main():
     global OFFLINE
     a=argparse.ArgumentParser(); a.add_argument('--offline',action='store_true'); args=a.parse_args(); OFFLINE=args.offline
-    sets={d:legacy(d,f) for d,f in LEGACY.items()}; sets.update({d:newer(d) for d in NEW})
+    sets={d:legacy(d,f) for d,f in LEGACY.items()}; sets.update({d:newer(d) for d in NEW if d!='349' or (ROOT/'reports/dept-349/catalog.json').exists()})
     digest=hashlib.sha256(b"buyer-layout-v1")
     for d,(date,rs,src) in sets.items():
         digest.update(d.encode()); digest.update(date.encode())
@@ -185,9 +187,9 @@ def main():
     rounds=sorted((p for p in out.iterdir() if p.is_dir() and (p/'manifest.json').exists()),reverse=True)
     links=lambda p:' · '.join(f'<a href="{p.name}/{f.name}">{f.stem}</a>' for f in sorted(p.glob('*.xlsx')))
     (out/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Catalog Excel</title><style>body{font:16px system-ui;max-width:1000px;margin:40px auto;padding:20px}section{padding:18px;border-bottom:1px solid #ddd}a{color:#174e45}</style><a href="../">Dashboard</a><h1>Catalog Excel downloads</h1><h2>Latest export</h2>'+links(dest)+'<h2>Archive</h2>'+''.join(f'<section><b>{p.name}</b><p>{links(p)}</p></section>' for p in rounds),encoding='utf-8')
-    (out/'latest.json').write_text(json.dumps({'path':key+'/All_Departments.xlsx'}))
+    (out/'latest.json').write_text(json.dumps({'path':key+'/All_Departments.xlsx','departments':list(sets)}))
     p=ROOT/'index.html'; text=p.read_text(); marker='<!-- catalog-excel-export -->'
     if marker not in text:
-        block=marker+'<div style="padding:12px;margin:8px 0;background:#e8f4ed;border-radius:8px"><a id="catalog-excel-latest" href="exports/">📊 전체 8개 Department Excel 다운로드</a> · <a href="exports/">부서별 / 과거 회차</a></div><script>fetch("exports/latest.json").then(r=>r.json()).then(d=>document.getElementById("catalog-excel-latest").href="exports/"+d.path).catch(()=>{});</script>'
+        block=marker+'<div style="padding:12px;margin:8px 0;background:#e8f4ed;border-radius:8px"><a id="catalog-excel-latest" href="exports/">📊 전체 Department Excel 다운로드</a> · <a href="exports/">부서별 / 과거 회차</a></div><script>fetch("exports/latest.json").then(r=>r.json()).then(d=>document.getElementById("catalog-excel-latest").href="exports/"+d.path).catch(()=>{});</script>'
         anchor='<div class="sec s-track">'; assert anchor in text; p.write_text(text.replace(anchor,anchor+block,1),encoding='utf-8')
 if __name__=='__main__': main()
