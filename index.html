@@ -211,7 +211,7 @@ a.card .rvb.no{background:#f4f3f6;color:var(--muted)}
 <div class="cols">
 <div class="main">
 
-<div class="sec s-track"><!-- catalog-excel-export --><div style="padding:12px;margin:8px 0;background:#e8f4ed;border-radius:8px"><a id="catalog-excel-latest" href="exports/">📊 전체 8개 Department Excel 다운로드</a> · <a href="exports/">부서별 / 과거 회차</a></div><script>fetch("exports/latest.json").then(r=>r.json()).then(d=>document.getElementById("catalog-excel-latest").href="exports/"+d.path).catch(()=>{});</script>
+<div class="sec s-track"><!-- catalog-excel-export --><div style="padding:12px;margin:8px 0;background:#e8f4ed;border-radius:8px"><a id="catalog-excel-latest" href="exports/">📊 전체 Department Excel 다운로드</a> · <a href="exports/">부서별 / 과거 회차</a></div><script>fetch("exports/latest.json").then(r=>r.json()).then(d=>document.getElementById("catalog-excel-latest").href="exports/"+d.path).catch(()=>{});</script>
   <div class="lbl">
     <div class="n">격주 트래킹</div>
     <div class="c">2주 단위 자동 수집</div>
@@ -341,6 +341,21 @@ a.card .rvb.no{background:#f4f3f6;color:var(--muted)}
         <div><b data-role="items">19</b><span>카탈로그</span></div>
         <div><b data-role="colors">22</b><span>컬러웨이</span></div>
         <div><span data-role="sync">기준선 · 2026-11-20</span></div>
+      </div>
+    </a>
+    <a class="card boy" href="reports/dept-349/" data-dept="349">
+      <div class="head">
+        <span class="ico">🛒</span>
+        <div>
+          <div class="t">D349-01 · A New Day</div>
+          <div class="d">Dept 349 · Class 01 · T.COM 카탈로그 트래킹 · Guest Feedback 미연결</div>
+        </div>
+        <span class="tag" data-role="date">대기</span>
+      </div>
+      <div class="foot">
+        <div><b data-role="items">—</b><span>카탈로그</span></div>
+        <div><b data-role="colors">—</b><span>컬러웨이</span></div>
+        <div><span data-role="sync">첫 수집 대기</span></div>
       </div>
     </a>
   </div>
@@ -611,7 +626,7 @@ a.card .rvb.no{background:#f4f3f6;color:var(--muted)}
 /* 신규 4개 Department: 동일 도메인의 최신 보고서 KPI를 메인 카드에 반영.
    수집이나 게시를 실행하는 기능은 아니며, 보고서 업데이트 시 화면 수치만 동기화한다. */
 (function () {
-  ['46', '18', '38', '328'].forEach(function (dept) {
+  ['46', '18', '38', '328', '349'].forEach(function (dept) {
     var card = document.querySelector('[data-dept="' + dept + '"]');
     if (!card) return;
     fetch('reports/dept-' + dept + '/index.html', { cache: 'no-store' })
@@ -646,7 +661,7 @@ a.card .rvb.no{background:#f4f3f6;color:var(--muted)}
         }
       })
       .catch(function () {
-        card.querySelector('[data-role="sync"]').textContent = '저장된 기준선 표시 · 보고서 동기화 확인 필요';
+        if (dept !== '349') card.querySelector('[data-role="sync"]').textContent = '저장된 기준선 표시 · 보고서 동기화 확인 필요';
       });
   });
 })();
