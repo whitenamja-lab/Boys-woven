@@ -3,7 +3,7 @@ name: Sync legacy reports from upstream
 on:
   workflow_dispatch:
   schedule:
-    - cron: '45 10 * * *'
+    - cron: '0 11 * * *'
 
 permissions:
   contents: write
@@ -16,47 +16,96 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
+      - name: Check three-day schedule
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import os
+          from datetime import date, datetime, timezone, timedelta
+          today = datetime.now(timezone(timedelta(hours=9))).date()
+          due = os.environ['EVENT'] == 'workflow_dispatch' or (today-date(2026,12,7)).days % 3 == 0
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('due='+str(due).lower()+'\n')
+          PY
       - name: Checkout fork
+        if: steps.gate.outputs.due == 'true'
         uses: actions/checkout@v4
         with:
           path: fork
-          persist-credentials: true
-
+          token: ${{ secrets.SYNC_PUBLISH_TOKEN || github.token }}
       - name: Checkout original upstream
+        if: steps.gate.outputs.due == 'true'
         uses: actions/checkout@v4
         with:
           repository: Bailey-Yoon/Bigkids-Knit
           ref: main
           path: upstream
           persist-credentials: false
-
-      - name: Copy only four legacy report directories
-        shell: bash
+      - name: Install HTML parser
+        if: steps.gate.outputs.due == 'true'
+        run: python -m pip install beautifulsoup4==4.13.4
+      - name: Synchronize selected reports and dashboard
+        if: steps.gate.outputs.due == 'true'
         run: |
-          set -euo pipefail
-          for dept in bigboys biggirls toddlerboys toddlergirls; do
-            src="upstream/reports/$dept"
-            dst="fork/reports/$dept"
-            if [ ! -d "$src" ]; then
-              echo "ERROR: Upstream directory missing: $src"
-              exit 1
-            fi
-            mkdir -p "$dst"
-            # Copy new/changed files, but NEVER delete fork files.
-            rsync -a --exclude='.git/' "$src/" "$dst/"
-          done
-
-      - name: Commit only synchronized legacy reports
+          python - <<'PY'
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          import shutil, re
+          up, dst = Path('upstream'), Path('fork')
+          folders = 'bigboys tcom feedback biggirls girls-tcom girls-feedback toddlerboys toddler-boys-tcom toddler-boys-feedback toddlergirls toddler-girls-tcom toddler-girls-feedback competitors'.split()
+          paths = ['reports/'+x for x in folders]+['assets/logos','data/raw-material.json']
+          for rel in paths:
+              if not (up/rel).exists(): raise RuntimeError('Missing upstream: '+rel)
+          def localize(s):
+              return s.replace('/Bigkids-Knit/', '/Boys-woven/')
+          # Update only selected dashboard elements, retaining all other markup byte-for-byte.
+          def patch(html, selector, source):
+              # BeautifulSoup locates the element; use its source line/column and balanced tags to replace original bytes.
+              soup=BeautifulSoup(html,'html.parser'); matches=soup.select(selector)
+              if len(matches)!=1: raise RuntimeError(f'Expected one {selector}, got {len(matches)}')
+              el=matches[0]; lines=html.splitlines(keepends=True); start=sum(map(len,lines[:el.sourceline-1]))+el.sourcepos
+              from html.parser import HTMLParser
+              class End(HTMLParser):
+                  def __init__(self): super().__init__(convert_charrefs=False); self.depth=0; self.end=None
+                  def handle_starttag(self,tag,attrs):
+                      if tag==el.name: self.depth+=1
+                  def handle_endtag(self,tag):
+                      if tag==el.name:
+                          self.depth-=1
+                          if self.depth==0 and self.end is None:
+                              line,col=self.getpos(); self.end=sum(map(len,chunk.splitlines(keepends=True)[:line-1]))+col+len(tag)+3
+              chunk=html[start:]; p=End(); p.feed(chunk)
+              if p.end is None: raise RuntimeError('Unclosed '+selector)
+              return html[:start]+localize(str(source))+html[start+p.end:]
+          source=BeautifulSoup((up/'index.html').read_text(encoding='utf-8'),'html.parser')
+          html=(dst/'index.html').read_text(encoding='utf-8')
+          selectors=['.s-track > .lbl']+[f'.s-track a[href="reports/{d}/"]' for d in ['bigboys','biggirls','toddlerboys','toddlergirls']]+['.s-comp','.s-asp']
+          for sel in selectors:
+              found=source.select(sel)
+              if len(found)!=1: raise RuntimeError('Unexpected upstream structure: '+sel)
+              html=patch(html,sel,found[0])
+          for rel in paths:
+              src=up/rel; target=dst/rel
+              for f in ([src] if src.is_file() else sorted(src.rglob('*'))):
+                  if not f.is_file(): continue
+                  out=target if src.is_file() else target/f.relative_to(src)
+                  out.parent.mkdir(parents=True,exist_ok=True)
+                  if f.suffix.lower() in ('.html','.js','.css'):
+                      out.write_text(localize(f.read_text(encoding='utf-8')),encoding='utf-8')
+                  else: shutil.copyfile(f,out)
+          (dst/'index.html').write_text(html,encoding='utf-8')
+          print('Updated selected dashboard sections and report dependencies; no files deleted.')
+          PY
+      - name: Commit selected changes
+        if: steps.gate.outputs.due == 'true'
         working-directory: fork
-        shell: bash
         run: |
           set -euo pipefail
-          git add -- reports/bigboys reports/biggirls reports/toddlerboys reports/toddlergirls
-          if git diff --cached --quiet; then
-            echo 'No legacy report changes.'
-            exit 0
-          fi
+          git add -- index.html reports/bigboys reports/biggirls reports/toddlerboys reports/toddlergirls reports/tcom reports/feedback reports/girls-tcom reports/girls-feedback reports/toddler-boys-tcom reports/toddler-boys-feedback reports/toddler-girls-tcom reports/toddler-girls-feedback reports/competitors assets/logos data/raw-material.json
+          if git diff --cached --quiet; then echo 'No changes'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Sync four legacy reports from upstream'
+          git commit -m 'Sync upstream reports and dashboard summaries'
           git push
