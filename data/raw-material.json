@@ -1,79 +1,79 @@
 {
  "degraded": false,
- "marketDataDate": "2026-11-20",
- "snapshotDate": "2026-11-20",
+ "marketDataDate": "2026-12-07",
+ "snapshotDate": "2026-12-07",
  "sources": [
   "vercel",
   "yahoo"
  ],
  "tiles": [
   {
-   "changePct": -0.13166155662960505,
+   "changePct": 0.473931168240979,
    "comment": "",
    "key": "usCotton",
    "label": "U.S. Cotton",
    "note": "ICE Dec-26 선물",
-   "price": 75.85,
+   "price": 86.92,
    "source": "yahoo:CTZ26.NYB",
    "unit": "¢/lb"
   },
   {
-   "changePct": 1.0,
-   "comment": "신장 지역의 수확량 감소 및 재배 면적 축소 우려",
+   "changePct": null,
+   "comment": "",
    "key": "chinaCotton",
    "label": "China Cotton",
    "note": "주간 리포트",
-   "price": 117.79,
+   "price": 114.64,
    "source": "vercel:weekly",
    "unit": "¢/lb"
   },
   {
-   "changePct": 3.98,
-   "comment": "강우량 부족으로 인한 신곡 수확지연 우려",
+   "changePct": null,
+   "comment": "",
    "key": "indiaCotton",
    "label": "India Cotton",
    "note": "주간 리포트",
-   "price": 95.86,
+   "price": 91.17,
    "source": "vercel:weekly",
    "unit": "¢/lb"
   },
   {
-   "changePct": 4.14,
-   "comment": "유가 상승과 주원료 (PTA,MEG) 및 물류 비용 급등",
+   "changePct": null,
+   "comment": "",
    "key": "psf",
    "label": "PSF",
    "note": "주간 리포트",
-   "price": 61.37,
+   "price": 58.33,
    "source": "vercel:weekly",
    "unit": "¢/lb"
   },
   {
-   "changePct": 0.52,
-   "comment": "실제수요 부진으로 인한 가격 상승 제한",
+   "changePct": null,
+   "comment": "",
    "key": "dty",
    "label": "DTY",
    "note": "주간 리포트",
-   "price": 70.67,
+   "price": 67.59,
    "source": "vercel:weekly",
    "unit": "¢/lb"
   },
   {
-   "changePct": 0.02403667317318837,
+   "changePct": 1.4551995813788452,
    "comment": "",
    "key": "wti",
    "label": "WTI Crude",
    "note": "NYMEX",
-   "price": 83.23,
+   "price": 84.36,
    "source": "yahoo:CL=F",
    "unit": "USD/bbl"
   },
   {
-   "changePct": -1.9025910992225157,
+   "changePct": 1.4187523579059647,
    "comment": "",
    "key": "brent",
    "label": "Brent Crude",
    "note": "Global benchmark",
-   "price": 90.23,
+   "price": 92.93,
    "source": "yahoo:BZ=F",
    "unit": "USD/bbl"
   }
