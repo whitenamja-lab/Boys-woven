@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>작업지시서 영문 변환 | Boys Woven</title>
+<style>
+:root{color-scheme:light;--ink:#172c38;--muted:#52656d;--line:#d8e2e4;--teal:#076457;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:#f1f6f5;color:var(--ink);font:15px/1.55 system-ui,"Malgun Gothic",sans-serif}
+header{border-bottom:1px solid var(--line);background:var(--paper)}header a{display:block;max-width:980px;margin:auto;padding:15px 24px;color:var(--teal);font-weight:700;text-decoration:none}
+main{max-width:980px;margin:auto;padding:42px 24px}.intro{margin-bottom:24px}h1{font-size:clamp(28px,5vw,44px);letter-spacing:-.05em;line-height:1.18;margin:0 0 12px}h2{font-size:20px;margin:0}.muted,p{color:var(--muted)}p{margin:.45rem 0}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:24px;margin-bottom:16px}
+.drop{display:grid;justify-items:center;text-align:center;gap:8px;border:2px dashed #8cabaa;background:#f6faf9;border-radius:11px;padding:24px}.drop[data-active]{background:#def4ed;border-color:var(--teal)}
+input,textarea,button{font:inherit}button{border-radius:8px;border:1px solid var(--teal);padding:8px 13px;font-weight:700;background:#fff;color:var(--teal);cursor:pointer}
+.primary{background:var(--teal);color:#fff}button:disabled{opacity:.5;cursor:default}.actions,.review-header{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.review-header{justify-content:space-between}
+#status{min-height:1.55em;margin:12px 0}.error{color:#9d2929}.warning{color:#895100}
+.table-wrap{overflow:auto;max-height:580px;margin-top:12px}table{width:100%;border-collapse:collapse;table-layout:fixed;min-width:560px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}th{background:#f1f6f5;position:sticky;top:0}td:nth-child(2){white-space:pre-wrap}
+textarea{width:100%;color:var(--ink);border:1px solid #9fb4b8;padding:6px;border-radius:5px;min-height:3em;resize:vertical}small{display:block;color:var(--muted)}[hidden]{display:none!important}
+@media(max-width:600px){main{padding:26px 14px}.panel{padding:14px}}
+</style>
+<script defer src="jszip.min.js"></script>
+<script defer src="glossary.js"></script>
+<script defer src="translator.js"></script>
+</head>
+<body>
+<header><a href="../../../">← Boys Woven</a></header>
+<main>
+  <div class="intro">
+    <h1>작업지시서 영문 변환</h1>
+    <p>엑셀의 한글 셀과 도식 텍스트 상자를 의류 생산 용어로 번역합니다.</p>
+  </div>
+  <section class="panel" aria-label="엑셀 파일 선택">
+    <div class="drop" id="drop">
+      <strong>작업지시서 Excel 파일을 끌어다 놓으세요</strong>
+      <small>.xlsx · 파일은 브라우저에서 처리됩니다</small>
+      <button class="primary" id="choose" type="button">Excel 파일 선택</button>
+      <input id="file" type="file" accept=".xlsx" hidden>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div class="actions" id="actions" hidden>
+      <button class="primary" id="download" type="button">영문 Excel 다운로드</button>
+      <button id="auto" type="button">남은 문구 자동 번역</button>
+    </div>
+    <small id="note" hidden></small>
+  </section>
+  <section class="panel" id="review" hidden aria-labelledby="review-title">
+    <div class="review-header">
+      <h2 id="review-title">번역 검토</h2>
+      <label><input type="checkbox" id="show-all"> 전체 문구 보기</label>
+    </div>
+    <p id="summary" aria-live="polite"></p>
+    <div class="table-wrap">
+      <table id="table">
+        <colgroup><col style="width:18%"><col style="width:38%"><col style="width:44%"></colgroup>
+        <thead><tr><th scope="col">위치</th><th scope="col">한글 원문</th><th scope="col">영문</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+</body>
+</html>
