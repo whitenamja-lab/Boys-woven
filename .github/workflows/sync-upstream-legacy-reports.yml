@@ -45,7 +45,7 @@ jobs:
           persist-credentials: false
       - name: Install HTML parser
         if: steps.gate.outputs.due == 'true'
-        run: python -m pip install beautifulsoup4==4.13.4 openpyxl==3.1.5
+        run: python -m pip install beautifulsoup4==4.13.4 openpyxl==3.1.5 Pillow==11.3.0
       - name: Synchronize selected reports and dashboard
         if: steps.gate.outputs.due == 'true'
         run: |
