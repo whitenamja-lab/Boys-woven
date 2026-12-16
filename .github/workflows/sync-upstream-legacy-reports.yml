@@ -45,7 +45,7 @@ jobs:
           persist-credentials: false
       - name: Install HTML parser
         if: steps.gate.outputs.due == 'true'
-        run: python -m pip install beautifulsoup4==4.13.4
+        run: python -m pip install beautifulsoup4==4.13.4 openpyxl==3.1.5
       - name: Synchronize selected reports and dashboard
         if: steps.gate.outputs.due == 'true'
         run: |
@@ -98,6 +98,10 @@ jobs:
           (dst/'index.html').write_text(html,encoding='utf-8')
           print('Updated selected dashboard sections and report dependencies; no files deleted.')
           PY
+      - name: Build competitor Excel archives
+        if: steps.gate.outputs.due == 'true'
+        working-directory: fork
+        run: python scripts/build_competitor_exports.py
       - name: Commit selected changes
         if: steps.gate.outputs.due == 'true'
         working-directory: fork
