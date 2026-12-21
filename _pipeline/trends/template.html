@@ -68,9 +68,9 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font
   <div class="arrow">↓</div>
   <div class="fbox w"><b>Design Element Classification</b><span>카테고리 · 원단 · 컬러 · 프린트 · 그래픽 · 실루엣 · 디테일 · 기법 · 테마</span><br><em class="st part">텍스트 기반 자동 태깅 (이미지 판독은 Phase 2)</em></div>
   <div class="arrow">↓</div>
-  <div class="fbox w"><b>Trend Scoring Engine</b><span>등장 비중 · 성장률 · 브랜드 확산 · 미국 상품화 · 시즌 적합성 · 시장 공백</span><br><em class="st ok">자동 산출 + 슬라이더로 조정</em></div>
+  <div class="fbox w"><b>Trend Scoring Engine</b><span>등장 비중 · 성장률 · 브랜드 확산 · 미국 상품화 · Target White Space · 시장 차별화</span><br><em class="st ok">자동 산출 + 슬라이더로 조정</em></div>
   <div class="arrow">↓</div>
-  <div class="fbox w"><b>US Market Validation</b><span>Target · Old Navy · Walmart · Gap · Carter's · Amazon</span><br><em class="st part">Target(46·38·328) · Old Navy · Walmart · Gap 반영 · Carter's · Amazon 수집 전</em></div>
+  <div class="fbox w"><b>US Market Validation</b><span>Target · Old Navy · Walmart · Gap · Carter's · Amazon</span><br><em class="st part">Target(33·46·76·38·328) · Old Navy · Walmart · Gap 반영 · Carter's · Amazon 수집 전</em></div>
   <div class="arrow">↓</div>
   <div class="fbox"><b>Next Season Forecast</b><span>Buyer Proposal · Moodboard · Sample Development</span><br><em class="st part">우선순위 표 · 예시 상품 → 무드보드 재료</em></div>
 </div></div>
@@ -93,17 +93,17 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font
 </div>
 
 <h2>Trend Opportunity Score <small>100점 만점 · 샘플 개발 우선순위</small></h2>
-<p class="h2sub">점수 = 성장 속도 25% + 브랜드 확산 25% + 미국 상품화 가능성 25% + 시즌 적합성 15% + 시장 차별화 기회 10%. 행을 누르면 점수 계산기·브랜드별 추이·예시 상품이 열립니다.</p>
+<p class="h2sub">점수 = 성장 속도 25% + 브랜드 확산 25% + 미국 상품화 가능성 25% + Target White Space 15% + 시장 차별화 기회 10%. White Space 를 비교할 수 없는 요소(Target 데이터가 없는 셔츠·상의 품목)는 그 15% 를 빼고 나머지 85% 로 환산합니다. 행을 누르면 점수 계산기·브랜드별 추이·예시 상품이 열립니다.</p>
 <div class="grid" style="grid-template-columns:1.55fr 1fr;align-items:start" id="scoreGrid">
 <div class="card" style="padding:12px">
   <div class="toolbar"><select id="dimFilter"></select><select id="priFilter"><option value="">우선순위 전체</option><option value="1">우선 샘플 개발 (80+)</option><option value="2">테스트 샘플 (65–79)</option><option value="3">지속 모니터링 (50–64)</option><option value="4">개발 보류 (&lt;50)</option></select><input type="search" id="q" placeholder="요소 검색"></div>
   <div class="tblwrap"><table id="tbl"><thead><tr>
-    <th data-k="name">요소</th><th data-k="latest">현재 비중</th><th data-k="growth">성장 %p</th><th data-k="adoptN">확산</th><th data-k="aest" title="Zara·H&M·Gap·Cotton On 평균">Aesthetic</th><th data-k="usv" title="Old Navy·Walmart 평균 / Target">US</th><th data-k="score">점수</th></tr></thead><tbody></tbody></table></div>
+    <th data-k="name">요소</th><th data-k="latest">현재 비중</th><th data-k="growth">성장 %p</th><th data-k="adoptN">확산</th><th data-k="aest" title="Zara·H&M·Gap·Cotton On 평균">Aesthetic</th><th data-k="bus" title="Old Navy·Walmart 평균">US</th><th data-k="wsv" title="Target 이 다루는 품목군 안의 경쟁사 비중 / Target 비중 → White Space 점수">Target WS</th><th data-k="score">점수</th></tr></thead><tbody></tbody></table></div>
 </div>
 <div class="card" id="detail"><p class="note">왼쪽 표에서 요소를 고르세요.</p></div>
 </div>
 <div class="card" style="margin-top:12px"><table class="srcs"><tr><th>점수</th><th>개발 방향</th><th>점수 산출 방식 (자동 초기값)</th></tr>
-<tr><td><span class="pri p1">80–100</span></td><td>우선 샘플 개발</td><td rowspan="4" class="note">성장 속도: 기준선 대비 비중 변화(%p)의 백분위 · 브랜드 확산: 최신 회차에 2건 이상 나온 브랜드 수 ÷ 6 · 미국 상품화: US 비중(Old Navy·Walmart 평균, Target 중 큰 값) ÷ Aesthetic 비중 · 시즌 적합성: 품목·원단 기본값(조정 필요) · 시장 차별화: Aesthetic 비중이 US 보다 높을수록 가점.<br>초기엔 전문가 판단으로 슬라이더를 맞추고, 이후 바이어 샘플 선택률·오더 전환율로 가중치를 고치면 됩니다. 조정값은 이 브라우저에 저장됩니다.</td></tr>
+<tr><td><span class="pri p1">80–100</span></td><td>우선 샘플 개발</td><td rowspan="4" class="note">성장 속도: 기준선 대비 비중 변화(%p)의 백분위 · 브랜드 확산: 최신 회차에 2건 이상 나온 브랜드 수 ÷ 6 · 미국 상품화: US 비중(Old Navy·Walmart 평균) ÷ Aesthetic 비중 · Target White Space: Target 이 다루는 품목군(하의·데님·아우터·셔츠·티·스웨트·니트)에서 2건 이상 하는 경쟁사 비율 × (1 − Target 비중 ÷ 경쟁사 평균 비중) — 경쟁사 6곳이 다 하고 Target 은 0 이면 100, Target 이 경쟁사만큼 하면 0 · 시장 차별화: Aesthetic 비중이 US 보다 높을수록 가점.<br>초기엔 전문가 판단으로 슬라이더를 맞추고, 이후 바이어 샘플 선택률·오더 전환율로 가중치를 고치면 됩니다. 조정값은 이 브라우저에 저장됩니다.</td></tr>
 <tr><td><span class="pri p2">65–79</span></td><td>테스트 샘플 개발</td></tr><tr><td><span class="pri p3">50–64</span></td><td>지속 모니터링</td></tr><tr><td><span class="pri p4">&lt; 50</span></td><td>개발 보류</td></tr></table></div>
 
 <h2>트렌드를 얼마나 먼저 볼 수 있나 <small>리드타임 가설</small></h2>
@@ -126,7 +126,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font
 </div>
 
 <h2>데이터 출처 · 수집 상태</h2>
-<div class="card"><table class="srcs" id="srcTbl"><thead><tr><th>브랜드</th><th>역할</th><th>회차</th><th>최신 회차 범위 내 스타일 (Woven / Boys 전체)</th><th>상태</th></tr></thead><tbody></tbody></table></div>
+<div class="card"><table class="srcs" id="srcTbl"><thead><tr><th>브랜드</th><th>역할</th><th>회차</th><th>최신 회차 범위 내 디자인 (Woven / Boys 전체) · 괄호는 사이트 목록 행 수</th><th>상태</th></tr></thead><tbody></tbody></table></div>
 
 <h2>분류 체계 <small>Woven Boys 기준</small></h2>
 <p class="h2sub">회색은 아직 3건 미만이라 집계에서 빠진 태그입니다. 같은 요소라도 기법을 나눠 봅니다 — 예) 그래픽이 <b>프린트</b>인지, <b>자수</b>인지, <b>패치·아플리케</b>인지.</p>
@@ -135,12 +135,13 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font
 <h2>방법 · 주의</h2>
 <div class="card note" style="font-size:13px;color:#444">
 <ul style="margin:0;padding-left:18px">
+<li><b>집계 단위</b>: 디자인. 같은 디자인의 여러 컬러는 1개로 셉니다 — Zara 는 컬러마다 행이 따로 있어 상품 코드로 묶고(1,972행 → 1,289디자인), 다른 브랜드는 1행이 이미 1스타일입니다. 이름으로는 묶지 않습니다. <b>컬러</b>만 「디자인 × 컬러」 단위(2색 디자인은 두 컬러에 1씩)로 세고, 비중의 분모도 디자인×컬러 수입니다(Target 동일). 컬러 수는 버리지 않고 <b>투자 깊이</b>(디자인당 평균 컬러 수)로 따로 보여 줍니다. Gap·Old Navy·Walmart 는 목록 화면의 컬러명이 일부만 남아 있어 컬러 비중이 덜 잡힐 수 있습니다.</li>
 <li><b>범위</b>: 사이트 연령 구간 Kids · Toddler, 소녀 상품 제외(상품명·설명·사이트 분류에 Girl/드레스·스커트 등), 신발·액세서리·속옷·잠옷·수영복·원피스 제외. <b>Woven</b> 은 셔츠·데님·아우터·바지 중 니트(플리스·저지·스웨트·니트) 단서가 없는 것.</li>
 <li><b>Zara</b> 는 사이트에 성별 구분이 없어 소녀 단서가 없는 상품을 Boy/Unisex 로 봅니다. 소녀 상품이 일부 섞일 수 있습니다.</li>
 <li><b>태깅</b>은 상품명·설명·컬러명·소재 문자열 규칙으로 합니다. 사진에만 보이는 요소(프린트 모티프, 봉제 디테일)는 아직 놓칩니다 → Phase 2 이미지 판독.</li>
 <li><b>회차</b>: 11/12(기준선) · 11/16 · 12/07. 회차 간격이 고르지 않고 아직 3회차뿐이라 성장률은 신호이지 확정이 아닙니다. 회차가 쌓일수록 신뢰도가 올라갑니다.</li>
 <li><b>H&amp;M</b> 은 상품 페이지 접근이 막혀 소재가 대부분 미수집, <b>Walmart</b> 는 상세(소재) 미수집입니다. 소재·원단 요소는 이 두 브랜드에서 적게 잡힙니다.</li>
-<li><b>Target</b> 은 신규 부서 46(Boys Bottoms) · 38(Boys Outerwear) · 328(Toddler Boys Outerwear) 현행 목록(11/20·11/23 기준선)을 US 검증 칸에만 씁니다.</li>
+<li><b>Target White Space</b> 는 Target Dept 76(Boys 8-16 · 12/07 카탈로그) · 33(Toddler Boys · 12/07 카탈로그) · 46(Boys Bottoms) · 38(Boys Outerwear) · 328(Toddler Boys Outerwear) 현행 목록과, 경쟁사 최신 회차의 같은 품목군(Target 이 다루는 Pants & Shorts · Denim · Outerwear · Shirt & Blouse · Tee & Top · Graphic Tee · Fleece & Sweatshirt · Knit & Sweater)을 비교합니다. Sets 등 Target 데이터에 없는 품목군만 비교에서 빠지고, 경쟁사 비중이 0 인 요소는 「—」로 두고 점수에서 뺍니다. 76·33 은 사이트 카탈로그(xlsx)의 시트·상품명·혼용률로 품목군과 우븐 여부를 판정합니다. 컬러는 Target 이 스타일마다 전 컬러웨이를 적어 비중이 높게 나오는 경향이 있습니다.</li>
 </ul></div>
 </div>
 
@@ -150,14 +151,14 @@ const D = JSON.parse(document.getElementById('data').textContent);
 const M = D.meta, BR = Object.keys(M.brands), DATES = M.dates;
 const COLS = ['#4c8bf5','#5cb85c','#f0883e','#a371f7','#14b8a6','#e5534b'];
 const DIM_KO = {Category:'카테고리',Fabric:'원단',Color:'컬러',Print:'프린트·패턴',Graphic:'그래픽',Silhouette:'실루엣',Detail:'디테일',Technique:'기법',Theme:'테마'};
-const W = [['s_growth','Trend Growth — 성장 속도',25],['s_adopt','Cross-brand Adoption — 브랜드 확산',25],['s_us','US Commercial Fit — 미국 상품화 가능성',25],['s_season','Season Relevance — 시즌 적합성',15],['s_gap','Market Gap — 시장 차별화 기회',10]];
+const W = [['s_growth','Trend Growth — 성장 속도',25],['s_adopt','Cross-brand Adoption — 브랜드 확산',25],['s_us','US Commercial Fit — 미국 상품화 가능성',25],['s_ws','Target White Space — 경쟁사는 하는데 Target 은 안 하는 정도',15],['s_gap','Market Gap — 시장 차별화 기회',10]];
 let scope = 'woven', sel = null, picked = [], sortK = 'score', sortDir = -1;
 const LS = (() => { try { const k='__wbti_adj'; return { get:()=>JSON.parse(localStorage.getItem(k)||'{}'), set:v=>localStorage.setItem(k,JSON.stringify(v)) }; } catch(e) { let m={}; return {get:()=>m,set:v=>m=v}; } })();
 const esc = s => String(s??'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const key = t => t.dim+'|'+t.name;
 const fmtD = d => d.slice(5).replace('-','/');
 function adj(t){ const a = LS.get()[scope+'|'+key(t)]; return a ? {...t, ...a} : t; }
-function score(t){ t = adj(t); return Math.round(W.reduce((s,[k,,w]) => s + t[k]*w/100, 0)*10)/10; }
+function score(t){ t = adj(t); const av=W.filter(([k])=>t[k]!=null); const sw=av.reduce((s,[,,w])=>s+w,0); return Math.round(av.reduce((s,[k,,w]) => s + t[k]*w, 0)/sw*10)/10; }
 function pri(s){ return s>=80?1:s>=65?2:s>=50?3:4; }
 const PRI = {1:'우선 샘플',2:'테스트 샘플',3:'모니터링',4:'보류'};
 const T = () => D[scope].trends;
@@ -170,7 +171,7 @@ function kpis(){
   const rising = T().filter(t=>t.growth>0.5).length;
   document.getElementById('kpis').innerHTML = [
     [BR.length+' + Target','추적 브랜드 (Aesthetic 4 · Business 2)'],[DATES.length+'회차','11/12 기준선 → 12/07'],
-    [tot.toLocaleString(),(scope==='woven'?'Woven Boys':'Boys 전체')+' 스타일 (최신 회차)'],[T().length+' / '+rising,'추적 요소 / +0.5%p 이상 성장']
+    [tot.toLocaleString(),(scope==='woven'?'Woven Boys':'Boys 전체')+' 디자인 (최신 회차 · 컬러 묶음)'],[T().length+' / '+rising,'추적 요소 / +0.5%p 이상 성장']
   ].map(([b,s])=>`<div class="card kpi"><b>${b}</b><span>${s}</span></div>`).join('');
 }
 function li(t, v, cls){ return `<li data-k="${esc(key(t))}"><span class="nm">${esc(t.name)}<small>${DIM_KO[t.dim]}</small></span><span class="${cls}">${v}</span></li>`; }
@@ -202,7 +203,7 @@ function tracker(){
 }
 function table(){
   const df=document.getElementById('dimFilter').value, pf=document.getElementById('priFilter').value, q=document.getElementById('q').value.toLowerCase();
-  let R=T().map(t=>({...t,adoptN:t.adopt.length,usv:Math.max(t.bus,t.target),sc:score(t)}));
+  let R=T().map(t=>({...t,adoptN:t.adopt.length,wsv:t.s_ws==null?-1:t.s_ws,sc:score(t)}));
   R=R.filter(t=>(!df||t.dim===df)&&(!pf||pri(t.sc)==pf)&&(!q||t.name.toLowerCase().includes(q)));
   R.sort((a,b)=>{const k=sortK==='score'?'sc':sortK; const A=a[k],B=b[k]; return (typeof A==='string'?A.localeCompare(B):(A-B))*sortDir;});
   const mxl=Math.max(...R.map(t=>t.latest),1);
@@ -210,8 +211,8 @@ function table(){
     <td><div style="display:flex;align-items:center;gap:6px"><div class="bar" style="width:60px"><i style="width:${100*t.latest/mxl}%"></i></div>${t.latest.toFixed(1)}%</div></td>
     <td class="${t.growth>0?'up':'down'}">${t.growth>0?'+':''}${t.growth.toFixed(1)}</td>
     <td><span class="bd" title="${t.adopt.map(b=>M.brands[b].name).join(', ')}">${BR.map(b=>`<i class="${t.adopt.includes(b)?'y':''}"></i>`).join('')}</span></td>
-    <td>${t.aest.toFixed(1)}%</td><td>${t.bus.toFixed(1)}% / ${t.target.toFixed(0)}%</td>
-    <td><b>${t.sc.toFixed(1)}</b> <span class="pri p${pri(t.sc)}">${PRI[pri(t.sc)]}</span></td></tr>`).join('') || '<tr><td colspan="7" class="note">해당 없음</td></tr>';
+    <td>${t.aest.toFixed(1)}%</td><td>${t.bus.toFixed(1)}%</td><td>${t.s_ws==null?'<span class="note" title="Target 비교 범위 밖">—</span>':`<b>${t.s_ws}</b> <span class="note">${t.comp_cmp.toFixed(0)}% vs ${t.target.toFixed(0)}%</span>`}</td>
+    <td><b>${t.sc.toFixed(1)}</b> <span class="pri p${pri(t.sc)}">${PRI[pri(t.sc)]}</span></td></tr>`).join('') || '<tr><td colspan="8" class="note">해당 없음</td></tr>';
   document.querySelectorAll('#tbl tr.r').forEach(r=>r.onclick=()=>openDetail(r.dataset.k));
 }
 function donut(v){const r=34,c=2*Math.PI*r,col=v>=80?'#1a7f37':v>=65?'#0969da':v>=50?'#bf8700':'#888';return `<svg width="86" height="86" viewBox="0 0 86 86"><circle cx="43" cy="43" r="${r}" fill="none" stroke="#eee" stroke-width="9"/><circle cx="43" cy="43" r="${r}" fill="none" stroke="${col}" stroke-width="9" stroke-dasharray="${c*v/100} ${c}" transform="rotate(-90 43 43)" stroke-linecap="round"/><text x="43" y="49" text-anchor="middle" font-size="20" font-weight="700">${Math.round(v)}</text></svg>`;}
@@ -219,13 +220,13 @@ function openDetail(k){
   sel=k; const t0=T().find(t=>key(t)===k); if(!t0) return; const t=adj(t0); table();
   const why={s_growth:`${fmtD(DATES[0])} ${t.avg[0]}% → ${fmtD(DATES[DATES.length-1])} ${t.latest}% (${t.growth>0?'+':''}${t.growth}%p)`,
     s_adopt:`${t.adopt.length}/${BR.length} 브랜드: ${t.adopt.map(b=>M.brands[b].name).join(', ')||'—'}`,
-    s_us:`US ${t.bus}% (Old Navy·Walmart) · Target ${t.target}% vs Aesthetic ${t.aest}%`, s_season:'품목·원단 기본값 — 개발 시즌에 맞게 조정', s_gap:`Aesthetic − US = ${(t.aest-Math.max(t.bus,t.target)).toFixed(1)}%p`};
+    s_us:`US ${t.bus}% (Old Navy·Walmart 평균) vs Aesthetic ${t.aest}%`, s_ws: t.s_ws==null ? 'Target 비교 범위 밖 — 같은 품목군 경쟁사 비중이 0 이라 점수에서 제외' : `같은 품목군 경쟁사 ${t.comp_cmp}% · ${t.comp_cmp_brands.length}/${BR.length} 브랜드 vs Target ${t.target}% (${t.target_n}개)`, s_gap:`Aesthetic − US = ${(t.aest-t.bus).toFixed(1)}%p`};
   const s=score(t0);
   const ser=BR.map((b,i)=>({n:M.brands[b].name,v:t.series[b],c:COLS[i]})).filter(s=>s.v.some(v=>v));
   document.getElementById('detail').innerHTML=`
-   <div class="note">${DIM_KO[t.dim]} · INTERACTIVE TREND SCORING</div>
+   <div class="note">${DIM_KO[t.dim]} · INTERACTIVE TREND SCORING${t0.depth?` · 투자 깊이: 이 요소가 들어간 디자인당 평균 <b>${t0.depth}색</b>`:''}</div>
    <div class="score"><div><div class="big" id="sv">${s.toFixed(1)} / 100</div><div class="lbl" id="sl">${['','Priority Development','Test Sample','Monitor','Hold'][pri(s)]}<small>${esc(t.name)} · ${PRI[pri(s)]}</small></div></div><div id="dn">${donut(s)}</div></div>
-   ${W.map(([kk,l,w])=>`<div class="sl"><div class="t"><span>${l} (${w}%)</span><b id="v_${kk}">${t[kk]}</b></div><input type="range" min="0" max="100" value="${t[kk]}" data-k="${kk}"><div class="why">${esc(why[kk])}</div></div>`).join('')}
+   ${W.map(([kk,l,w])=>`<div class="sl"><div class="t"><span>${l} (${w}%)</span><b id="v_${kk}">${t[kk]==null?'—':t[kk]}</b></div><input type="range" min="0" max="100" value="${t[kk]==null?0:t[kk]}" data-k="${kk}" ${t[kk]==null?'disabled':''}><div class="why">${esc(why[kk])}</div></div>`).join('')}
    <button class="btn" id="reset">자동 산출값으로 초기화</button>
    <h3 style="font-size:14px;margin:18px 0 4px">브랜드별 비중 추이</h3>${chartSvg(ser,DATES.map(fmtD),{w:520,h:260})}
    <div class="legend">${ser.map(s=>`<span><i class="dot" style="background:${s.c}"></i>${s.n}</span>`).join('')}</div>
@@ -236,8 +237,8 @@ function openDetail(k){
 }
 function sources(){
   const roles={zara:'Aesthetic · Trend',hm:'Aesthetic',gap:'Aesthetic · US',cottonon:'Aesthetic',oldnavy:'Business · US',walmart:'Business · US'};
-  let h=BR.map(b=>`<tr><td><a href="../competitors/${b}/">${M.brands[b].name}</a></td><td>${roles[b]}</td><td>${DATES.map(fmtD).join(' · ')}</td><td>${M.scope_counts.woven[b]} / ${M.scope_counts.all[b]}</td><td><em class="st ok">격주 수집 중</em></td></tr>`).join('');
-  h+=`<tr><td><a href="../dept-46/">Target</a></td><td>US 검증</td><td>11/20 · 11/23 (기준선)</td><td>Dept 46·38·328 · ${M.target_n} 스타일</td><td><em class="st ok">격주 수집 중</em></td></tr>`;
+  let h=BR.map(b=>`<tr><td><a href="../competitors/${b}/">${M.brands[b].name}</a></td><td>${roles[b]}</td><td>${DATES.map(fmtD).join(' · ')}</td><td>${M.scope_counts.woven[b]} / ${M.scope_counts.all[b]} <span class="note">(행 ${M.row_counts.woven[b]} / ${M.row_counts.all[b]})</span></td><td><em class="st ok">격주 수집 중</em></td></tr>`).join('');
+  h+=`<tr><td><a href="../dept-46/">Target</a></td><td>US 검증</td><td>76·33: 12/07 카탈로그 · 46·38·328: 11/20 · 11/23 (기준선)</td><td>Dept ${(M.target_depts||[]).map(d=>d+' '+((M.target_by_dept||{})[d]||[0])[0]).join(' · ')} · 합계 ${M.target_n} 스타일 (우븐 ${M.target_woven})</td><td><em class="st ok">격주 수집 중</em></td></tr>`;
   h+=['NEXT|Commercial · EU','Carter\'s|US 검증','Amazon|Business · US','EU 독립 브랜드|Creative'].map(x=>{const [n,r]=x.split('|');return `<tr><td>${n}</td><td>${r}</td><td>—</td><td>—</td><td><em class="st wait">수집 전</em></td></tr>`;}).join('');
   document.querySelector('#srcTbl tbody').innerHTML=h;
 }
