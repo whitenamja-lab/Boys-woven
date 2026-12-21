@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woven Boys Trend Intelligence</title>
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--ink:#1f2328;--mut:#6b7078;--line:#e6e6e2;--acc:#cc0000;--pos:#1a7f37;--neg:#cf222e;--b1:#4c8bf5;--b2:#5cb85c;--b3:#f0883e;--b4:#a371f7;--b5:#14b8a6;--b6:#e5534b}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.5}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:20px 20px 60px}
+.top{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);margin-bottom:6px}.top a{text-decoration:none;color:var(--mut)}.top a:hover{color:var(--ink)}
+h1{font-size:26px;margin:4px 0 2px;letter-spacing:-.3px}.sub{color:var(--mut);margin:0 0 18px}
+h2{font-size:18px;margin:34px 0 4px}h2 small{font-weight:400;color:var(--mut);font-size:13px;margin-left:6px}.h2sub{color:var(--mut);margin:0 0 12px;font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:1fr 1fr}
+@media(max-width:860px){.g3,.g4,.g2{grid-template-columns:1fr}}
+.kpi b{display:block;font-size:26px;letter-spacing:-.5px}.kpi span{color:var(--mut);font-size:12px}
+.tabs{display:inline-flex;background:#ececea;border-radius:10px;padding:3px;gap:2px}.tabs button{border:0;background:transparent;padding:6px 12px;border-radius:8px;cursor:pointer;font:inherit;font-size:13px;color:var(--mut)}.tabs button.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
+select,input[type=search]{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+/* flow */
+.flow{display:flex;flex-direction:column;align-items:stretch;gap:0}.flow .row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.fbox{background:#f3f3f1;border-radius:12px;padding:12px 14px;text-align:center}.fbox.w{background:#fff;border:1px solid var(--line)}
+.fbox b{display:block;font-size:14px}.fbox span{font-size:12px;color:var(--mut)}.arrow{text-align:center;color:#999;font-size:13px;line-height:22px}
+.st{display:inline-block;font-size:11px;border-radius:10px;padding:0 8px;margin-top:5px;font-weight:600}.st.ok{background:#dafbe1;color:#1a7f37}.st.part{background:#fff8c5;color:#7d4e00}.st.wait{background:#eee;color:#666}
+/* report */
+.rep h3{font-size:14px;margin:0 0 10px;display:flex;align-items:center;gap:6px}.rep ol{margin:0;padding:0;list-style:none}.rep li{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-top:1px solid #f0f0ee;cursor:pointer}.rep li:first-child{border-top:0}.rep li:hover .nm{text-decoration:underline}
+.nm small{color:var(--mut);font-size:11px;margin-left:4px}.up{color:var(--pos);font-weight:700}.down{color:var(--neg);font-weight:700}.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+/* chart */
+.chart svg{width:100%;height:auto;display:block}.legend{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;font-size:12px;margin-top:6px}.legend span{display:inline-flex;align-items:center;gap:5px}
+.deltas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}.deltas div{font-size:12px;color:var(--mut)}.deltas b{display:block;font-size:20px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.chip{border:1px solid var(--line);background:#fff;border-radius:14px;padding:3px 10px;font-size:12px;cursor:pointer}.chip.on{border-color:var(--ink);background:var(--ink);color:#fff}
+/* table */
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font-weight:600;color:var(--mut);font-size:12px;padding:8px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap;position:sticky;top:0;background:#fff}td{padding:8px;border-bottom:1px solid #f2f2ef;vertical-align:middle}tr.r:hover{background:#fafaf8;cursor:pointer}tr.sel{background:#fff5f5}
+.dim{font-size:11px;color:var(--mut);background:#f2f2ef;border-radius:6px;padding:1px 6px}.bd{display:inline-flex;gap:3px}.bd i{width:9px;height:9px;border-radius:2px;background:#e6e6e2;display:inline-block}.bd i.y{background:var(--ink)}
+.bar{height:6px;background:#eee;border-radius:3px;position:relative;min-width:60px}.bar>i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:#7a8594}
+.pri{font-size:11px;font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap}.p1{background:#dafbe1;color:#1a7f37}.p2{background:#ddf4ff;color:#0969da}.p3{background:#fff8c5;color:#7d4e00}.p4{background:#eee;color:#666}
+.tblwrap{max-height:560px;overflow:auto;border-radius:10px}
+/* detail */
+.detail{display:none}.detail.on{display:block}.score{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.score .big{font-size:28px;font-weight:700}.score .lbl{font-weight:600}.score .lbl small{display:block;font-weight:400;color:var(--mut);font-size:12px}
+.sl{margin:12px 0}.sl .t{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}.sl .t b{color:var(--ink);font-size:14px}.sl input{width:100%;accent-color:#555}.sl .why{font-size:11px;color:#999}
+.btn{border:1px solid var(--line);background:#fff;border-radius:18px;padding:7px 14px;font:inherit;font-size:13px;cursor:pointer;width:100%}
+.ex{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}.ex a{text-decoration:none;font-size:11px;color:var(--mut)}.ex img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;background:#eee;display:block}.ex b{display:block;color:var(--ink);font-weight:500;font-size:12px;line-height:1.3;margin-top:4px;max-height:2.6em;overflow:hidden}.new{color:var(--acc);font-weight:700}
+.lead .ln{margin:10px 0}.lead .lt{display:flex;justify-content:space-between;font-size:13px}.lead .lt span{color:var(--mut)}.lead .track{height:10px;background:#eee;border-radius:5px;margin-top:5px;position:relative}.lead .track i{position:absolute;top:0;bottom:0;border-radius:5px;background:#6b7787}
+.note{font-size:12px;color:var(--mut)}.warn{background:#fff8e6;border:1px solid #f2dfa7;border-radius:10px;padding:10px 12px;font-size:12px;color:#6b5200}
+.tax td:first-child{font-weight:600;white-space:nowrap}.tax td{font-size:12px}
+.srcs td,.srcs th{font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="../../">📊 Big Kids Hub</a> <span>|</span> <span>📈 Trend Intelligence</span></div>
+<h1>Woven Boys &amp; Toddler Boys — Trend Intelligence</h1>
+<p class="sub">신상품을 모으는 데서 끝내지 않고, 디자인 요소가 <b>얼마나 빨리 늘고</b> <b>몇 개 브랜드에서 반복되는지</b>를 추적해 다음 시즌 개발 우선순위를 정하는 보드 · 기준일 <b id="built"></b></p>
+
+<div class="grid g4" id="kpis"></div>
+
+<h2>시스템 구조 <small>Kidswear Trend Intelligence System</small></h2>
+<p class="h2sub">단계별로 지금 실제로 돌아가는 부분과 아직 수집 전인 부분을 표시했습니다.</p>
+<div class="card"><div class="flow">
+  <div class="row">
+    <div class="fbox"><b>🛍 ZARA · H&amp;M · Gap · Cotton On</b><span>Trend · Aesthetic Signal</span><br><em class="st ok">격주 수집 중</em></div>
+    <div class="fbox"><b>🏬 NEXT</b><span>Commercial Signal</span><br><em class="st wait">수집 전</em></div>
+    <div class="fbox"><b>🎨 EU 독립 브랜드 · 전시회</b><span>Creative Signal</span><br><em class="st wait">수집 전 (아래 리드타임 참고)</em></div>
+  </div>
+  <div class="arrow">↓</div>
+  <div class="fbox w"><b>New Arrival Collection</b><span>상품 이미지 · 가격 · 첫 등장일 · 소재 · 카테고리 · 컬러웨이</span><br><em class="st ok">6개 브랜드 × 3회차</em></div>
+  <div class="arrow">↓</div>
+  <div class="fbox w"><b>Design Element Classification</b><span>카테고리 · 원단 · 컬러 · 프린트 · 그래픽 · 실루엣 · 디테일 · 기법 · 테마</span><br><em class="st part">텍스트 기반 자동 태깅 (이미지 판독은 Phase 2)</em></div>
+  <div class="arrow">↓</div>
+  <div class="fbox w"><b>Trend Scoring Engine</b><span>등장 비중 · 성장률 · 브랜드 확산 · 미국 상품화 · 시즌 적합성 · 시장 공백</span><br><em class="st ok">자동 산출 + 슬라이더로 조정</em></div>
+  <div class="arrow">↓</div>
+  <div class="fbox w"><b>US Market Validation</b><span>Target · Old Navy · Walmart · Gap · Carter's · Amazon</span><br><em class="st part">Target(46·38·328) · Old Navy · Walmart · Gap 반영 · Carter's · Amazon 수집 전</em></div>
+  <div class="arrow">↓</div>
+  <div class="fbox"><b>Next Season Forecast</b><span>Buyer Proposal · Moodboard · Sample Development</span><br><em class="st part">우선순위 표 · 예시 상품 → 무드보드 재료</em></div>
+</div></div>
+
+<h2>Weekly Trend Report <small id="repdates"></small></h2>
+<p class="h2sub">브랜드별 비중을 브랜드마다 같은 무게로 평균했습니다(Zara 물량에 끌려가지 않게). 항목을 누르면 아래 상세로 이동합니다.</p>
+<div class="toolbar"><div class="tabs" id="scopeTabs"><button data-s="woven" class="on">Woven Boys</button><button data-s="all">Boys 전체 (니트 포함)</button></div></div>
+<div class="grid g3 rep">
+  <div class="card"><h3>🔺 빠르게 늘고 있는 요소</h3><ol id="risers"></ol></div>
+  <div class="card"><h3>🌱 새로 퍼지기 시작한 요소 <span class="note">(기준선엔 없고 이번에 2건 이상 등장한 브랜드)</span></h3><ol id="emerging"></ol></div>
+  <div class="card"><h3>🔻 줄고 있는 요소</h3><ol id="decliners"></ol></div>
+</div>
+<p class="note" style="margin-top:8px">⚠ 줄어드는 요소 중 패딩·셰르파·후드 같은 아우터 요소는 겨울 → 봄 신상 전환에 따른 계절 변동일 가능성이 큽니다. 웹사이트 신상 비중은 브랜드의 공급 전략을 보여줄 뿐 실제 판매량이 아닙니다.</p>
+
+<h2>Weekly Trend Tracker <small>회차별 등장 비중 (%)</small></h2>
+<div class="card chart">
+  <div class="toolbar"><select id="dimSel"></select><span class="note">요소를 눌러 그래프에 넣고 빼세요 (최대 6개)</span></div>
+  <div class="pick" id="pick"></div>
+  <div id="chart"></div><div class="legend" id="legend"></div><div class="deltas" id="deltas"></div>
+</div>
+
+<h2>Trend Opportunity Score <small>100점 만점 · 샘플 개발 우선순위</small></h2>
+<p class="h2sub">점수 = 성장 속도 25% + 브랜드 확산 25% + 미국 상품화 가능성 25% + 시즌 적합성 15% + 시장 차별화 기회 10%. 행을 누르면 점수 계산기·브랜드별 추이·예시 상품이 열립니다.</p>
+<div class="grid" style="grid-template-columns:1.55fr 1fr;align-items:start" id="scoreGrid">
+<div class="card" style="padding:12px">
+  <div class="toolbar"><select id="dimFilter"></select><select id="priFilter"><option value="">우선순위 전체</option><option value="1">우선 샘플 개발 (80+)</option><option value="2">테스트 샘플 (65–79)</option><option value="3">지속 모니터링 (50–64)</option><option value="4">개발 보류 (&lt;50)</option></select><input type="search" id="q" placeholder="요소 검색"></div>
+  <div class="tblwrap"><table id="tbl"><thead><tr>
+    <th data-k="name">요소</th><th data-k="latest">현재 비중</th><th data-k="growth">성장 %p</th><th data-k="adoptN">확산</th><th data-k="aest" title="Zara·H&M·Gap·Cotton On 평균">Aesthetic</th><th data-k="usv" title="Old Navy·Walmart 평균 / Target">US</th><th data-k="score">점수</th></tr></thead><tbody></tbody></table></div>
+</div>
+<div class="card" id="detail"><p class="note">왼쪽 표에서 요소를 고르세요.</p></div>
+</div>
+<div class="card" style="margin-top:12px"><table class="srcs"><tr><th>점수</th><th>개발 방향</th><th>점수 산출 방식 (자동 초기값)</th></tr>
+<tr><td><span class="pri p1">80–100</span></td><td>우선 샘플 개발</td><td rowspan="4" class="note">성장 속도: 기준선 대비 비중 변화(%p)의 백분위 · 브랜드 확산: 최신 회차에 2건 이상 나온 브랜드 수 ÷ 6 · 미국 상품화: US 비중(Old Navy·Walmart 평균, Target 중 큰 값) ÷ Aesthetic 비중 · 시즌 적합성: 품목·원단 기본값(조정 필요) · 시장 차별화: Aesthetic 비중이 US 보다 높을수록 가점.<br>초기엔 전문가 판단으로 슬라이더를 맞추고, 이후 바이어 샘플 선택률·오더 전환율로 가중치를 고치면 됩니다. 조정값은 이 브라우저에 저장됩니다.</td></tr>
+<tr><td><span class="pri p2">65–79</span></td><td>테스트 샘플 개발</td></tr><tr><td><span class="pri p3">50–64</span></td><td>지속 모니터링</td></tr><tr><td><span class="pri p4">&lt; 50</span></td><td>개발 보류</td></tr></table></div>
+
+<h2>트렌드를 얼마나 먼저 볼 수 있나 <small>리드타임 가설</small></h2>
+<div class="grid g2">
+<div class="card lead">
+  <div class="note" style="margin-bottom:6px">목표 개발 일정 기준의 가설입니다. 실제 선행 기간은 품목·시즌·바이어 일정에 따라 달라집니다.</div>
+  <div class="ln"><div class="lt"><b>유럽 패션쇼 · 트레이드쇼</b><span>6–12개월 전 · <em class="st wait">수집 전</em></span></div><div class="track"><i style="left:0;width:100%"></i></div></div>
+  <div class="ln"><div class="lt"><b>유럽 독립 디자이너 브랜드</b><span>4–9개월 전 · <em class="st wait">수집 전</em></span></div><div class="track"><i style="left:0;width:75%"></i></div></div>
+  <div class="ln"><div class="lt"><b>ZARA / NEXT</b><span>0–6개월 전 · <em class="st part">Zara 수집 중</em></span></div><div class="track"><i style="left:0;width:50%"></i></div></div>
+  <div class="ln"><div class="lt"><b>미국 시장 신상품</b><span>0–3개월 전 · <em class="st ok">수집 중</em></span></div><div class="track"><i style="left:0;width:25%"></i></div></div>
+  <p class="note">Zara·NEXT 만 보면 이미 상업화된 트렌드를 뒤따라갈 수 있습니다. 그래서 전시회와 독립 브랜드를 위 단계에 두는 구조가 필요합니다.</p>
+</div>
+<div class="card"><table class="srcs"><tr><th>패션쇼 · 전시회</th><th>분석 목적</th><th>상태</th></tr>
+<tr><td>Playtime Paris</td><td>독립 브랜드, 크리에이티브 트렌드</td><td><em class="st wait">수동 입력 예정</em></td></tr>
+<tr><td>Pitti Bimbo</td><td>유럽 키즈웨어 컬렉션</td><td><em class="st wait">수동 입력 예정</em></td></tr>
+<tr><td>Playtime New York</td><td>유럽 트렌드의 미국 시장 접점</td><td><em class="st wait">수동 입력 예정</em></td></tr>
+<tr><td>CIFF</td><td>북유럽 패션 트렌드</td><td><em class="st wait">수동 입력 예정</em></td></tr>
+<tr><td>FIMI</td><td>스페인 키즈웨어</td><td><em class="st wait">수동 입력 예정</em></td></tr></table>
+<p class="note">전시회 시즌 리포트·룩북에서 뽑은 요소를 같은 분류 체계로 태깅해 넣으면, 같은 요소가 나중에 Zara·미국 시장에 나타나는 시점을 비교할 수 있습니다.</p></div>
+</div>
+
+<h2>데이터 출처 · 수집 상태</h2>
+<div class="card"><table class="srcs" id="srcTbl"><thead><tr><th>브랜드</th><th>역할</th><th>회차</th><th>최신 회차 범위 내 스타일 (Woven / Boys 전체)</th><th>상태</th></tr></thead><tbody></tbody></table></div>
+
+<h2>분류 체계 <small>Woven Boys 기준</small></h2>
+<p class="h2sub">회색은 아직 3건 미만이라 집계에서 빠진 태그입니다. 같은 요소라도 기법을 나눠 봅니다 — 예) 그래픽이 <b>프린트</b>인지, <b>자수</b>인지, <b>패치·아플리케</b>인지.</p>
+<div class="card"><table class="tax" id="taxTbl"></table></div>
+
+<h2>방법 · 주의</h2>
+<div class="card note" style="font-size:13px;color:#444">
+<ul style="margin:0;padding-left:18px">
+<li><b>범위</b>: 사이트 연령 구간 Kids · Toddler, 소녀 상품 제외(상품명·설명·사이트 분류에 Girl/드레스·스커트 등), 신발·액세서리·속옷·잠옷·수영복·원피스 제외. <b>Woven</b> 은 셔츠·데님·아우터·바지 중 니트(플리스·저지·스웨트·니트) 단서가 없는 것.</li>
+<li><b>Zara</b> 는 사이트에 성별 구분이 없어 소녀 단서가 없는 상품을 Boy/Unisex 로 봅니다. 소녀 상품이 일부 섞일 수 있습니다.</li>
+<li><b>태깅</b>은 상품명·설명·컬러명·소재 문자열 규칙으로 합니다. 사진에만 보이는 요소(프린트 모티프, 봉제 디테일)는 아직 놓칩니다 → Phase 2 이미지 판독.</li>
+<li><b>회차</b>: 11/12(기준선) · 11/16 · 12/07. 회차 간격이 고르지 않고 아직 3회차뿐이라 성장률은 신호이지 확정이 아닙니다. 회차가 쌓일수록 신뢰도가 올라갑니다.</li>
+<li><b>H&amp;M</b> 은 상품 페이지 접근이 막혀 소재가 대부분 미수집, <b>Walmart</b> 는 상세(소재) 미수집입니다. 소재·원단 요소는 이 두 브랜드에서 적게 잡힙니다.</li>
+<li><b>Target</b> 은 신규 부서 46(Boys Bottoms) · 38(Boys Outerwear) · 328(Toddler Boys Outerwear) 현행 목록(11/20·11/23 기준선)을 US 검증 칸에만 씁니다.</li>
+</ul></div>
+</div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const M = D.meta, BR = Object.keys(M.brands), DATES = M.dates;
+const COLS = ['#4c8bf5','#5cb85c','#f0883e','#a371f7','#14b8a6','#e5534b'];
+const DIM_KO = {Category:'카테고리',Fabric:'원단',Color:'컬러',Print:'프린트·패턴',Graphic:'그래픽',Silhouette:'실루엣',Detail:'디테일',Technique:'기법',Theme:'테마'};
+const W = [['s_growth','Trend Growth — 성장 속도',25],['s_adopt','Cross-brand Adoption — 브랜드 확산',25],['s_us','US Commercial Fit — 미국 상품화 가능성',25],['s_season','Season Relevance — 시즌 적합성',15],['s_gap','Market Gap — 시장 차별화 기회',10]];
+let scope = 'woven', sel = null, picked = [], sortK = 'score', sortDir = -1;
+const LS = (() => { try { const k='__wbti_adj'; return { get:()=>JSON.parse(localStorage.getItem(k)||'{}'), set:v=>localStorage.setItem(k,JSON.stringify(v)) }; } catch(e) { let m={}; return {get:()=>m,set:v=>m=v}; } })();
+const esc = s => String(s??'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const key = t => t.dim+'|'+t.name;
+const fmtD = d => d.slice(5).replace('-','/');
+function adj(t){ const a = LS.get()[scope+'|'+key(t)]; return a ? {...t, ...a} : t; }
+function score(t){ t = adj(t); return Math.round(W.reduce((s,[k,,w]) => s + t[k]*w/100, 0)*10)/10; }
+function pri(s){ return s>=80?1:s>=65?2:s>=50?3:4; }
+const PRI = {1:'우선 샘플',2:'테스트 샘플',3:'모니터링',4:'보류'};
+const T = () => D[scope].trends;
+
+document.getElementById('built').textContent = DATES[DATES.length-1];
+document.getElementById('repdates').textContent = fmtD(DATES[0])+' → '+fmtD(DATES[DATES.length-1]);
+
+function kpis(){
+  const sc = M.scope_counts[scope]; const tot = Object.values(sc).reduce((a,b)=>a+b,0);
+  const rising = T().filter(t=>t.growth>0.5).length;
+  document.getElementById('kpis').innerHTML = [
+    [BR.length+' + Target','추적 브랜드 (Aesthetic 4 · Business 2)'],[DATES.length+'회차','11/12 기준선 → 12/07'],
+    [tot.toLocaleString(),(scope==='woven'?'Woven Boys':'Boys 전체')+' 스타일 (최신 회차)'],[T().length+' / '+rising,'추적 요소 / +0.5%p 이상 성장']
+  ].map(([b,s])=>`<div class="card kpi"><b>${b}</b><span>${s}</span></div>`).join('');
+}
+function li(t, v, cls){ return `<li data-k="${esc(key(t))}"><span class="nm">${esc(t.name)}<small>${DIM_KO[t.dim]}</small></span><span class="${cls}">${v}</span></li>`; }
+function report(){
+  const A = T().filter(t => t.n_latest >= 5);
+  document.getElementById('risers').innerHTML = [...A].sort((a,b)=>b.growth-a.growth).slice(0,7).map(t=>li(t,'+'+t.growth.toFixed(1)+'%p','up')).join('');
+  document.getElementById('decliners').innerHTML = [...A].sort((a,b)=>a.growth-b.growth).slice(0,7).map(t=>li(t,t.growth.toFixed(1)+'%p','down')).join('');
+  const E = T().filter(t => t.first_seen_brands.length).sort((a,b)=>b.first_seen_brands.length-a.first_seen_brands.length || b.growth-a.growth).slice(0,7);
+  document.getElementById('emerging').innerHTML = E.length ? E.map(t=>li(t, t.first_seen_brands.map(b=>M.brands[b].name).join(', '), 'note')).join('') : '<li class="note">이번 회차엔 없음</li>';
+  document.querySelectorAll('.rep li[data-k]').forEach(el => el.onclick = () => { openDetail(el.dataset.k); document.getElementById('scoreGrid').scrollIntoView({behavior:'smooth'}); });
+}
+function chartSvg(series, labels, opts={}){
+  const w=opts.w||1000,h=opts.h||300,p={l:44,r:16,t:14,b:30}; const all=series.flatMap(s=>s.v.filter(v=>v!=null)); let mx=Math.max(1,...all); mx=Math.ceil(mx/ (mx>20?7:mx>8?4:2))*(mx>20?7:mx>8?4:2);
+  const x=i=>p.l+(labels.length===1?0:i*(w-p.l-p.r)/(labels.length-1)), y=v=>p.t+(h-p.t-p.b)*(1-v/mx);
+  let g=''; for(let k=0;k<=4;k++){const v=mx*k/4; g+=`<line x1="${p.l}" x2="${w-p.r}" y1="${y(v)}" y2="${y(v)}" stroke="#eee"/><text x="${p.l-8}" y="${y(v)+4}" font-size="11" text-anchor="end" fill="#888">${Math.round(v*10)/10}%</text>`;}
+  labels.forEach((l,i)=>g+=`<text x="${x(i)}" y="${h-8}" font-size="11" text-anchor="middle" fill="#888">${l}</text>`);
+  series.forEach(s=>{const pts=s.v.map((v,i)=>v==null?null:[x(i),y(v)]).filter(Boolean); g+=`<polyline fill="none" stroke="${s.c}" stroke-width="2.5" points="${pts.map(p=>p.join(',')).join(' ')}"/>`+pts.map((q,i)=>`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="${s.c}"><title>${esc(s.n)} ${s.v.filter(v=>v!=null)[i]}%</title></circle>`).join('');});
+  return `<svg viewBox="0 0 ${w} ${h}" role="img">${g}</svg>`;
+}
+function tracker(){
+  const dsel=document.getElementById('dimSel'); const dim=dsel.value;
+  const pool=T().filter(t=>!dim||t.dim===dim).sort((a,b)=>b.latest-a.latest);
+  document.getElementById('pick').innerHTML=pool.slice(0,40).map(t=>`<span class="chip ${picked.includes(key(t))?'on':''}" data-k="${esc(key(t))}">${esc(t.name)}</span>`).join('');
+  document.querySelectorAll('#pick .chip').forEach(c=>c.onclick=()=>{const k=c.dataset.k; picked=picked.includes(k)?picked.filter(x=>x!==k):[...picked,k].slice(-6); tracker();});
+  const S=picked.map((k,i)=>{const t=T().find(t=>key(t)===k); return t&&{n:t.name,v:t.avg,c:COLS[i],t};}).filter(Boolean);
+  document.getElementById('chart').innerHTML=S.length?chartSvg(S,DATES.map(fmtD)):'<p class="note">요소를 고르세요</p>';
+  document.getElementById('legend').innerHTML=S.map(s=>`<span><i class="dot" style="background:${s.c}"></i>${esc(s.n)}</span>`).join('');
+  document.getElementById('deltas').innerHTML=S.map(s=>{const g=s.t.growth; const lab=g>=1?'빠른 성장':g>0.3?'완만한 성장':g>-0.3?'정체':'감소 추세'; return `<div>${esc(s.n)}<b class="${g>0?'up':'down'}">${g>0?'+':''}${g.toFixed(1)}%p</b>${lab} · ${s.t.adopt.length}/${BR.length} 브랜드</div>`;}).join('');
+}
+function table(){
+  const df=document.getElementById('dimFilter').value, pf=document.getElementById('priFilter').value, q=document.getElementById('q').value.toLowerCase();
+  let R=T().map(t=>({...t,adoptN:t.adopt.length,usv:Math.max(t.bus,t.target),sc:score(t)}));
+  R=R.filter(t=>(!df||t.dim===df)&&(!pf||pri(t.sc)==pf)&&(!q||t.name.toLowerCase().includes(q)));
+  R.sort((a,b)=>{const k=sortK==='score'?'sc':sortK; const A=a[k],B=b[k]; return (typeof A==='string'?A.localeCompare(B):(A-B))*sortDir;});
+  const mxl=Math.max(...R.map(t=>t.latest),1);
+  document.querySelector('#tbl tbody').innerHTML=R.map(t=>`<tr class="r ${sel===key(t)?'sel':''}" data-k="${esc(key(t))}"><td><b>${esc(t.name)}</b><br><span class="dim">${DIM_KO[t.dim]}</span></td>
+    <td><div style="display:flex;align-items:center;gap:6px"><div class="bar" style="width:60px"><i style="width:${100*t.latest/mxl}%"></i></div>${t.latest.toFixed(1)}%</div></td>
+    <td class="${t.growth>0?'up':'down'}">${t.growth>0?'+':''}${t.growth.toFixed(1)}</td>
+    <td><span class="bd" title="${t.adopt.map(b=>M.brands[b].name).join(', ')}">${BR.map(b=>`<i class="${t.adopt.includes(b)?'y':''}"></i>`).join('')}</span></td>
+    <td>${t.aest.toFixed(1)}%</td><td>${t.bus.toFixed(1)}% / ${t.target.toFixed(0)}%</td>
+    <td><b>${t.sc.toFixed(1)}</b> <span class="pri p${pri(t.sc)}">${PRI[pri(t.sc)]}</span></td></tr>`).join('') || '<tr><td colspan="7" class="note">해당 없음</td></tr>';
+  document.querySelectorAll('#tbl tr.r').forEach(r=>r.onclick=()=>openDetail(r.dataset.k));
+}
+function donut(v){const r=34,c=2*Math.PI*r,col=v>=80?'#1a7f37':v>=65?'#0969da':v>=50?'#bf8700':'#888';return `<svg width="86" height="86" viewBox="0 0 86 86"><circle cx="43" cy="43" r="${r}" fill="none" stroke="#eee" stroke-width="9"/><circle cx="43" cy="43" r="${r}" fill="none" stroke="${col}" stroke-width="9" stroke-dasharray="${c*v/100} ${c}" transform="rotate(-90 43 43)" stroke-linecap="round"/><text x="43" y="49" text-anchor="middle" font-size="20" font-weight="700">${Math.round(v)}</text></svg>`;}
+function openDetail(k){
+  sel=k; const t0=T().find(t=>key(t)===k); if(!t0) return; const t=adj(t0); table();
+  const why={s_growth:`${fmtD(DATES[0])} ${t.avg[0]}% → ${fmtD(DATES[DATES.length-1])} ${t.latest}% (${t.growth>0?'+':''}${t.growth}%p)`,
+    s_adopt:`${t.adopt.length}/${BR.length} 브랜드: ${t.adopt.map(b=>M.brands[b].name).join(', ')||'—'}`,
+    s_us:`US ${t.bus}% (Old Navy·Walmart) · Target ${t.target}% vs Aesthetic ${t.aest}%`, s_season:'품목·원단 기본값 — 개발 시즌에 맞게 조정', s_gap:`Aesthetic − US = ${(t.aest-Math.max(t.bus,t.target)).toFixed(1)}%p`};
+  const s=score(t0);
+  const ser=BR.map((b,i)=>({n:M.brands[b].name,v:t.series[b],c:COLS[i]})).filter(s=>s.v.some(v=>v));
+  document.getElementById('detail').innerHTML=`
+   <div class="note">${DIM_KO[t.dim]} · INTERACTIVE TREND SCORING</div>
+   <div class="score"><div><div class="big" id="sv">${s.toFixed(1)} / 100</div><div class="lbl" id="sl">${['','Priority Development','Test Sample','Monitor','Hold'][pri(s)]}<small>${esc(t.name)} · ${PRI[pri(s)]}</small></div></div><div id="dn">${donut(s)}</div></div>
+   ${W.map(([kk,l,w])=>`<div class="sl"><div class="t"><span>${l} (${w}%)</span><b id="v_${kk}">${t[kk]}</b></div><input type="range" min="0" max="100" value="${t[kk]}" data-k="${kk}"><div class="why">${esc(why[kk])}</div></div>`).join('')}
+   <button class="btn" id="reset">자동 산출값으로 초기화</button>
+   <h3 style="font-size:14px;margin:18px 0 4px">브랜드별 비중 추이</h3>${chartSvg(ser,DATES.map(fmtD),{w:520,h:260})}
+   <div class="legend">${ser.map(s=>`<span><i class="dot" style="background:${s.c}"></i>${s.n}</span>`).join('')}</div>
+   <h3 style="font-size:14px;margin:18px 0 8px">최신 회차 예시 상품 <span class="note">(신상 우선 · 무드보드 재료)</span></h3>
+   <div class="ex">${(t0.ex||[]).map(i=>D.EX[i]).map(e=>`<a href="${esc(e.url)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(e.img)}" alt="" referrerpolicy="no-referrer"><b>${esc(e.nm)}</b>${M.brands[e.b].name} · ${esc(e.pr)} ${e.new?'<span class="new">NEW</span>':''}</a>`).join('')||'<span class="note">예시 없음</span>'}</div>`;
+  document.querySelectorAll('#detail input[type=range]').forEach(inp=>inp.oninput=()=>{const A=LS.get(); const kk=scope+'|'+k; A[kk]={...(A[kk]||{}),[inp.dataset.k]:+inp.value}; LS.set(A); document.getElementById('v_'+inp.dataset.k).textContent=inp.value; const ns=score(t0); document.getElementById('sv').textContent=ns.toFixed(1)+' / 100'; document.getElementById('dn').innerHTML=donut(ns); document.getElementById('sl').innerHTML=`${['','Priority Development','Test Sample','Monitor','Hold'][pri(ns)]}<small>${esc(t.name)} · ${PRI[pri(ns)]}</small>`; table();});
+  document.getElementById('reset').onclick=()=>{const A=LS.get(); delete A[scope+'|'+k]; LS.set(A); openDetail(k);};
+}
+function sources(){
+  const roles={zara:'Aesthetic · Trend',hm:'Aesthetic',gap:'Aesthetic · US',cottonon:'Aesthetic',oldnavy:'Business · US',walmart:'Business · US'};
+  let h=BR.map(b=>`<tr><td><a href="../competitors/${b}/">${M.brands[b].name}</a></td><td>${roles[b]}</td><td>${DATES.map(fmtD).join(' · ')}</td><td>${M.scope_counts.woven[b]} / ${M.scope_counts.all[b]}</td><td><em class="st ok">격주 수집 중</em></td></tr>`).join('');
+  h+=`<tr><td><a href="../dept-46/">Target</a></td><td>US 검증</td><td>11/20 · 11/23 (기준선)</td><td>Dept 46·38·328 · ${M.target_n} 스타일</td><td><em class="st ok">격주 수집 중</em></td></tr>`;
+  h+=['NEXT|Commercial · EU','Carter\'s|US 검증','Amazon|Business · US','EU 독립 브랜드|Creative'].map(x=>{const [n,r]=x.split('|');return `<tr><td>${n}</td><td>${r}</td><td>—</td><td>—</td><td><em class="st wait">수집 전</em></td></tr>`;}).join('');
+  document.querySelector('#srcTbl tbody').innerHTML=h;
+}
+function taxonomy(){
+  const rows=[['Age Group','연령','Toddler (1½–6Y) · Kids (4–18) — 사이트 구간 기준, Baby 제외'],['Gender','성별','Boy · Unisex — Girl 제외 (Zara 는 성별 구분 없음 → 소녀 단서 없으면 Unisex)'],['Construction','구조','Woven · Knit — 탭으로 전환']];
+  const live=new Set(D.woven.trends.concat(D.all.trends).map(key));
+  document.getElementById('taxTbl').innerHTML=rows.map(([a,b,c])=>`<tr><td>${a}<br><span class="note">${b}</span></td><td>${c}</td></tr>`).join('')+Object.keys(DIM_KO).map(d=>`<tr><td>${d}<br><span class="note">${DIM_KO[d]}</span></td><td>${(M.taxonomy[d]||[]).map(n=>live.has(d+'|'+n)?esc(n):`<span style="color:#aaa" title="최신 회차 3건 미만">${esc(n)}</span>`).join(' · ')}</td></tr>`).join('');
+}
+function fillDims(){ const o='<option value="">전체 차원</option>'+Object.entries(DIM_KO).map(([k,v])=>`<option value="${k}">${v} (${k})</option>`).join(''); document.getElementById('dimSel').innerHTML=o; document.getElementById('dimFilter').innerHTML=o; }
+function defaultPicks(){ picked=[...T()].filter(t=>t.n_latest>=5&&t.dim!=='Color').sort((a,b)=>b.growth-a.growth).slice(0,2).concat([...T()].filter(t=>t.n_latest>=5).sort((a,b)=>a.growth-b.growth).slice(0,1)).map(key); }
+function render(){ kpis(); report(); tracker(); table(); if(sel&&T().some(t=>key(t)===sel)) openDetail(sel); else { sel=null; document.getElementById('detail').innerHTML='<p class="note">왼쪽 표에서 요소를 고르세요.</p>'; } }
+document.querySelectorAll('#scopeTabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#scopeTabs button').forEach(x=>x.classList.toggle('on',x===b)); scope=b.dataset.s; defaultPicks(); render();});
+document.getElementById('dimSel').onchange=tracker; ['dimFilter','priFilter'].forEach(i=>document.getElementById(i).onchange=table); document.getElementById('q').oninput=table;
+document.querySelectorAll('#tbl th').forEach(th=>th.onclick=()=>{const k=th.dataset.k; sortDir=sortK===k?-sortDir:-1; sortK=k; table();});
+fillDims(); sources(); taxonomy(); defaultPicks(); render();
+</script>
+</body>
+</html>
