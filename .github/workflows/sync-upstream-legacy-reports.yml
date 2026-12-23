@@ -81,7 +81,7 @@ jobs:
               return html[:start]+localize(str(source))+html[start+p.end:]
           source=BeautifulSoup((up/'index.html').read_text(encoding='utf-8'),'html.parser')
           html=(dst/'index.html').read_text(encoding='utf-8')
-          selectors=['.s-track > .lbl']+[f'.s-track a[href="reports/{d}/"]' for d in ['bigboys','biggirls','toddlerboys','toddlergirls']]+['.s-comp','.s-asp']
+          selectors=['.s-track > .lbl']+[f'.s-track a[href="reports/{d}/"]' for d in ['bigboys','biggirls','toddlerboys','toddlergirls']]+['.sec.s-comp:has(a[href^="reports/competitors/"])','.sec.s-asp:has(a[href^="reports/competitors/"])']
           for sel in selectors:
               found=source.select(sel)
               if len(found)!=1: raise RuntimeError('Unexpected upstream structure: '+sel)
