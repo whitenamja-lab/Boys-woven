@@ -90,6 +90,8 @@ jobs:
               src=up/rel; target=dst/rel
               for f in ([src] if src.is_file() else sorted(src.rglob('*'))):
                   if not f.is_file(): continue
+                  # NEXT is local to this fork; never overwrite its approved snapshots.
+                  if rel == 'reports/competitors' and f.relative_to(src).parts[0] == 'next': continue
                   out=target if src.is_file() else target/f.relative_to(src)
                   out.parent.mkdir(parents=True,exist_ok=True)
                   if f.suffix.lower() in ('.html','.js','.css'):
@@ -98,6 +100,10 @@ jobs:
           (dst/'index.html').write_text(html,encoding='utf-8')
           print('Updated selected dashboard sections and report dependencies; no files deleted.')
           PY
+      - name: Build NEXT approved-data reports and restore dashboard cards
+        if: steps.gate.outputs.due == 'true'
+        working-directory: fork
+        run: python scripts/build_next_reports.py
       - name: Build competitor Excel archives
         if: steps.gate.outputs.due == 'true'
         working-directory: fork
