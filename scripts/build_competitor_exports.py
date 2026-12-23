@@ -20,6 +20,9 @@ BRANDS='walmart oldnavy gap abercrombie zara cottonon hm ao76 tns bellerose hann
 HEAD=['Brand','Collection Date','Age','Category','ID','Product Description','Program','Product URL','Photo URL','Colorways','Colors','Swatch URLs','Material / Fit / Vendor','Retail Price','Sale Price','Review','Status','Source Report']
 def text(el): return el.get_text(' ',strip=True) if el else ''
 def parse(p):
+ if p.parent.name=='next':
+  from build_next_reports import export_rows
+  return export_rows(p.stem)
  s=BeautifulSoup(p.read_text(encoding='utf-8'),'html.parser'); h=next(x for x in s.find_all('h2') if '전 품목' in text(x)); expected=int(re.search(r'[\d,]+',text(h)).group().replace(',','')); new=set(); age=cat=''; rows=[]
  for t in s.select('table.rt'):
   if t.sourceline<h.sourceline:
@@ -42,6 +45,16 @@ OFFLINE=os.environ.get('COMP_OFFLINE')=='1'
 from functools import lru_cache
 @lru_cache(maxsize=4096)
 def fetch_image(url):
+ # NEXT photos come only from explicitly authorized, locally supplied media.
+ prefix='/Boys-woven/reports/competitors/next/media/'
+ if url.startswith(prefix):
+  local_root=(BASE/'next'/'media').resolve()
+  local=(local_root/url[len(prefix):]).resolve()
+  if not local.is_relative_to(local_root) or not local.is_file(): return None
+  try:
+   with PILImage.open(local) as im:
+    im=ImageOps.exif_transpose(im).convert('RGB'); im.thumbnail((300,300)); out=BytesIO(); im.save(out,'JPEG',quality=82); return out.getvalue()
+  except Exception: return None
  if not url.startswith('https://'): return None
  key=hashlib.sha256(url.encode()).hexdigest(); path=CACHE/(key+'.jpg')
  if path.exists(): return path.read_bytes()
@@ -62,11 +75,11 @@ def image_at(sheet,raw,col,row,maxw,maxh):
 def write(path,groups):
  w=Workbook(); w.remove(w.active); missing=0
  for brand,rows in groups.items():
-  folder=BASE/brand; templates=sorted(folder.glob('*NewArrivals*.xlsx')); template=load_workbook(templates[-1]) if templates else None
+  folder=BASE/brand; templates=sorted((BASE/'oldnavy' if brand=='next' else folder).glob('*NewArrivals*.xlsx')); template=load_workbook(templates[-1]) if templates else None
   bycat=defaultdict(list)
   for r in rows: bycat[r[3] or 'Other'].append(r)
   order=([c for c in template.sheetnames if c in bycat] if template else [])+[c for c in bycat if not template or c not in template.sheetnames]
-  urls={u for r in rows for u in [r[8],*r[11].split(' | ')] if u}
+  urls={u for r in rows for u in [r[8],*r[11].split(' | ')] if u and (brand!='next' or u.startswith('/Boys-woven/reports/competitors/next/media/'))}
   with ThreadPoolExecutor(max_workers=16) as pool: imgs=dict(zip(sorted(urls),pool.map(fetch_image,sorted(urls))))
   for cat in order:
    name=(cat if len(groups)==1 else brand+' '+cat); name=re.sub(r'[\\/*?:\[\]]','-',name)[:31]; sh=w.create_sheet(name)
@@ -117,10 +130,19 @@ def patch_rounds(p):
 
 def main():
  dates={}; total=0
- for brand in BRANDS:
+ for brand in BRANDS+(['next'] if any((BASE/'next').glob('20??-??-??.html')) else []):
   folder=BASE/brand; links=[]
   for p in sorted(folder.glob('20??-??-??.html'),reverse=True):
-   rows=parse(p); total+=len(rows); dates.setdefault(p.stem,{})[brand]=rows; name=f'All_Items_{p.stem}.xlsx'; write(folder/name,{brand:rows}); link=f'<a href="{name}" download>📊 {p.stem} 전 품목 Excel ({len(rows):,})</a>'; links.append(link); patch(p,link)
+   rows=parse(p); total+=len(rows); dates.setdefault(p.stem,{})[brand]=rows; name=f'All_Items_{p.stem}.xlsx'; write(folder/name,{brand:rows}); link=f'<a href="{name}" download>📊 {p.stem} 전 품목 Excel ({len(rows):,})</a>'
+   if brand=='next':
+    new_rows=[r for r in rows if r[16]=='New']
+    new_path=folder/f'NEXT_Kids_NewArrivals_{p.stem}.xlsx'
+    if new_rows:
+     write(new_path,{brand:new_rows})
+     link+=f'<br><a href="{new_path.name}" download>📊 신상 Excel ({len(new_rows):,})</a>'
+    elif new_path.exists():
+     new_path.unlink()
+   links.append(link); patch(p,link)
   patch_rounds(folder/'index.html')
  links=[]
  for date,groups in sorted(dates.items(),reverse=True):
