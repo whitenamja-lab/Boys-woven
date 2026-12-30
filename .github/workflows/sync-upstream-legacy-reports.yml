@@ -51,6 +51,7 @@ jobs:
           report_paths = ['index.html', 'assets/logos'] + ['reports/'+d for d in folders]
           reports = fingerprint('upstream', report_paths)
           next_input = fingerprint('fork', ['incoming/next'])
+          ms_input = fingerprint('fork', ['incoming/ms'])
           today = datetime.now(timezone(timedelta(hours=9))).date()
           state_path = Path('fork/data/upstream-sync-state.json')
           reasons = []
@@ -68,6 +69,8 @@ jobs:
               reasons.append('new or changed upstream reports/dashboard')
           if state.get('next_input_fingerprint') != next_input:
               reasons.append('new or changed local NEXT input')
+          if state.get('ms_input_fingerprint') != ms_input:
+              reasons.append('new or changed local M&S input')
           try:
               elapsed = (today - date.fromisoformat(state['last_successful_sync_kst'])).days
               if elapsed < 0 or elapsed >= 3:
@@ -80,6 +83,7 @@ jobs:
               f.write('due='+str(due).lower()+'\n')
               f.write('reports_fingerprint='+reports+'\n')
               f.write('next_fingerprint='+next_input+'\n')
+              f.write('ms_fingerprint='+ms_input+'\n')
               f.write('sync_date='+today.isoformat()+'\n')
           PY
       - name: Install HTML parser
@@ -129,8 +133,8 @@ jobs:
               src=up/rel; target=dst/rel
               for f in ([src] if src.is_file() else sorted(src.rglob('*'))):
                   if not f.is_file(): continue
-                  # NEXT is local to this fork; never overwrite its approved snapshots.
-                  if rel == 'reports/competitors' and f.relative_to(src).parts[0] == 'next': continue
+                  # NEXT and M&S are local to this fork; never overwrite their approved snapshots.
+                  if rel == 'reports/competitors' and f.relative_to(src).parts[0] in {'next','ms'}: continue
                   out=target if src.is_file() else target/f.relative_to(src)
                   out.parent.mkdir(parents=True,exist_ok=True)
                   if f.suffix.lower() in ('.html','.js','.css'):
@@ -143,6 +147,10 @@ jobs:
         if: steps.gate.outputs.due == 'true'
         working-directory: fork
         run: python scripts/build_next_reports.py
+      - name: Build M&S approved-data reports and restore dashboard cards
+        if: steps.gate.outputs.due == 'true'
+        working-directory: fork
+        run: python scripts/build_ms_reports.py
       - name: Build competitor Excel archives
         if: steps.gate.outputs.due == 'true'
         working-directory: fork
@@ -153,6 +161,7 @@ jobs:
         env:
           REPORTS_FINGERPRINT: ${{ steps.gate.outputs.reports_fingerprint }}
           NEXT_FINGERPRINT: ${{ steps.gate.outputs.next_fingerprint }}
+          MS_FINGERPRINT: ${{ steps.gate.outputs.ms_fingerprint }}
           SYNC_DATE: ${{ steps.gate.outputs.sync_date }}
         run: |
           python - <<'PY'
@@ -164,6 +173,7 @@ jobs:
               'schema_version': 1,
               'upstream_reports_fingerprint': os.environ['REPORTS_FINGERPRINT'],
               'next_input_fingerprint': os.environ['NEXT_FINGERPRINT'],
+              'ms_input_fingerprint': os.environ['MS_FINGERPRINT'],
               'last_successful_sync_kst': os.environ['SYNC_DATE'],
           }, indent=2) + '\n', encoding='utf-8')
           PY
