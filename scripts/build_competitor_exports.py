@@ -17,11 +17,15 @@ from openpyxl.utils import get_column_letter
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'reports/competitors'
 BRANDS='walmart oldnavy gap abercrombie zara cottonon hm ao76 tns bellerose hanna pacsun'.split()
+LOCAL_BRANDS={'next':'NEXT','ms':'MS'}
 HEAD=['Brand','Collection Date','Age','Category','ID','Product Description','Program','Product URL','Photo URL','Colorways','Colors','Swatch URLs','Material / Fit / Vendor','Retail Price','Sale Price','Review','Status','Source Report']
 def text(el): return el.get_text(' ',strip=True) if el else ''
 def parse(p):
  if p.parent.name=='next':
   from build_next_reports import export_rows
+  return export_rows(p.stem)
+ if p.parent.name=='ms':
+  from build_ms_reports import export_rows
   return export_rows(p.stem)
  s=BeautifulSoup(p.read_text(encoding='utf-8'),'html.parser'); h=next(x for x in s.find_all('h2') if '전 품목' in text(x)); expected=int(re.search(r'[\d,]+',text(h)).group().replace(',','')); new=set(); age=cat=''; rows=[]
  for t in s.select('table.rt'):
@@ -45,10 +49,11 @@ OFFLINE=os.environ.get('COMP_OFFLINE')=='1'
 from functools import lru_cache
 @lru_cache(maxsize=4096)
 def fetch_image(url):
- # NEXT photos come only from explicitly authorized, locally supplied media.
- prefix='/Boys-woven/reports/competitors/next/media/'
- if url.startswith(prefix):
-  local_root=(BASE/'next'/'media').resolve()
+ # Local-brand photos come only from explicitly authorized, locally supplied media.
+ local_brand=next((b for b in LOCAL_BRANDS if url.startswith(f'/Boys-woven/reports/competitors/{b}/media/')),None)
+ if local_brand:
+  prefix=f'/Boys-woven/reports/competitors/{local_brand}/media/'
+  local_root=(BASE/local_brand/'media').resolve()
   local=(local_root/url[len(prefix):]).resolve()
   if not local.is_relative_to(local_root) or not local.is_file(): return None
   try:
@@ -75,16 +80,16 @@ def image_at(sheet,raw,col,row,maxw,maxh):
 def write(path,groups):
  w=Workbook(); w.remove(w.active); missing=0
  for brand,rows in groups.items():
-  folder=BASE/brand; templates=sorted((BASE/'oldnavy' if brand=='next' else folder).glob('*NewArrivals*.xlsx')); template=load_workbook(templates[-1]) if templates else None
+  folder=BASE/brand; templates=sorted((BASE/'oldnavy' if brand in LOCAL_BRANDS else folder).glob('*NewArrivals*.xlsx')); template=load_workbook(templates[-1]) if templates else None
   bycat=defaultdict(list)
   for r in rows: bycat[r[3] or 'Other'].append(r)
   order=([c for c in template.sheetnames if c in bycat] if template else [])+[c for c in bycat if not template or c not in template.sheetnames]
-  urls={u for r in rows for u in [r[8],*r[11].split(' | ')] if u and (brand!='next' or u.startswith('/Boys-woven/reports/competitors/next/media/'))}
+  urls={u for r in rows for u in [r[8],*r[11].split(' | ')] if u and (brand not in LOCAL_BRANDS or u.startswith(f'/Boys-woven/reports/competitors/{brand}/media/'))}
   with ThreadPoolExecutor(max_workers=16) as pool: imgs=dict(zip(sorted(urls),pool.map(fetch_image,sorted(urls))))
   for cat in order:
    name=(cat if len(groups)==1 else brand+' '+cat); name=re.sub(r'[\\/*?:\[\]]','-',name)[:31]; sh=w.create_sheet(name)
    ref=(template[cat] if cat in template.sheetnames else template.active) if template else None
-   labels=[brand.upper(),'Vendor','Description','Photo','Retail Price','F. Contents','Colorways','Link','Model Shot','Style ID','Age · Gender','Swatch']
+   labels=['M&S' if brand=='ms' else brand.upper(),'Vendor','Description','Photo','Retail Price (GBP)' if brand=='ms' else 'Retail Price','F. Contents','Colorways','Link','Model Shot','Style ID','Age · Gender','Swatch']
    for i,label in enumerate(labels,1):
     sh.cell(i,1,label); sh.row_dimensions[i].height=(ref.row_dimensions[i].height if ref else [17.4,17.4,45,149.25,30,33,45,32.25,40,17.4,17.4,48][i-1])
     sh.column_dimensions['A'].width=18; sh.freeze_panes='B3'; sh.sheet_view.showGridLines=False
@@ -130,13 +135,13 @@ def patch_rounds(p):
 
 def main():
  dates={}; total=0
- for brand in BRANDS+(['next'] if any((BASE/'next').glob('20??-??-??.html')) else []):
+ for brand in BRANDS+[b for b in LOCAL_BRANDS if any((BASE/b).glob('20??-??-??.html'))]:
   folder=BASE/brand; links=[]
   for p in sorted(folder.glob('20??-??-??.html'),reverse=True):
    rows=parse(p); total+=len(rows); dates.setdefault(p.stem,{})[brand]=rows; name=f'All_Items_{p.stem}.xlsx'; write(folder/name,{brand:rows}); link=f'<a href="{name}" download>📊 {p.stem} 전 품목 Excel ({len(rows):,})</a>'
-   if brand=='next':
+   if brand in LOCAL_BRANDS:
     new_rows=[r for r in rows if r[16]=='New']
-    new_path=folder/f'NEXT_Kids_NewArrivals_{p.stem}.xlsx'
+    new_path=folder/f'{LOCAL_BRANDS[brand]}_Kids_NewArrivals_{p.stem}.xlsx'
     if new_rows:
      write(new_path,{brand:new_rows})
      link+=f'<br><a href="{new_path.name}" download>📊 신상 Excel ({len(new_rows):,})</a>'
