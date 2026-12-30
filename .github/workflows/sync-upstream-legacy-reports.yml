@@ -16,33 +16,72 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Check three-day schedule
-        id: gate
-        env:
-          EVENT: ${{ github.event_name }}
-        run: |
-          python - <<'PY'
-          import os
-          from datetime import date, datetime, timezone, timedelta
-          today = datetime.now(timezone(timedelta(hours=9))).date()
-          due = os.environ['EVENT'] == 'workflow_dispatch' or (today-date(2026,12,7)).days % 3 == 0
-          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
-              f.write('due='+str(due).lower()+'\n')
-          PY
+      # Check the latest commits every day; publish immediately when report inputs change.
+      # The three-day refresh is a fallback, not a calendar-day gate.
       - name: Checkout fork
-        if: steps.gate.outputs.due == 'true'
         uses: actions/checkout@v4
         with:
           path: fork
           token: ${{ secrets.SYNC_PUBLISH_TOKEN || github.token }}
       - name: Checkout original upstream
-        if: steps.gate.outputs.due == 'true'
         uses: actions/checkout@v4
         with:
           repository: Bailey-Yoon/Bigkids-Knit
           ref: main
           path: upstream
           persist-credentials: false
+      - name: Check changed reports or three-day refresh
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, subprocess
+          from pathlib import Path
+          from datetime import date, datetime, timezone, timedelta
+
+          def fingerprint(repo, paths):
+              tree = subprocess.check_output(
+                  ['git', '-C', repo, 'ls-tree', '-r', '-z', 'HEAD', '--', *paths]
+              )
+              return hashlib.sha256(tree).hexdigest()
+
+          folders = 'bigboys tcom feedback biggirls girls-tcom girls-feedback toddlerboys toddler-boys-tcom toddler-boys-feedback toddlergirls toddler-girls-tcom toddler-girls-feedback competitors'.split()
+          # Raw-material data can change daily; the three-day fallback handles it.
+          report_paths = ['index.html', 'assets/logos'] + ['reports/'+d for d in folders]
+          reports = fingerprint('upstream', report_paths)
+          next_input = fingerprint('fork', ['incoming/next'])
+          today = datetime.now(timezone(timedelta(hours=9))).date()
+          state_path = Path('fork/data/upstream-sync-state.json')
+          reasons = []
+          state = {}
+          if state_path.exists():
+              try:
+                  state = json.loads(state_path.read_text(encoding='utf-8'))
+                  if not isinstance(state, dict) or state.get('schema_version') != 1:
+                      state = {}
+              except (ValueError, OSError):
+                  state = {}
+          if os.environ['EVENT'] == 'workflow_dispatch':
+              reasons.append('manual run')
+          if state.get('upstream_reports_fingerprint') != reports:
+              reasons.append('new or changed upstream reports/dashboard')
+          if state.get('next_input_fingerprint') != next_input:
+              reasons.append('new or changed local NEXT input')
+          try:
+              elapsed = (today - date.fromisoformat(state['last_successful_sync_kst'])).days
+              if elapsed < 0 or elapsed >= 3:
+                  reasons.append('three-day refresh due')
+          except (KeyError, TypeError, ValueError):
+              reasons.append('no valid successful sync record')
+          due = bool(reasons)
+          print('Sync required: ' + '; '.join(reasons) if due else 'No report changes; three-day refresh not yet due.')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+              f.write('due='+str(due).lower()+'\n')
+              f.write('reports_fingerprint='+reports+'\n')
+              f.write('next_fingerprint='+next_input+'\n')
+              f.write('sync_date='+today.isoformat()+'\n')
+          PY
       - name: Install HTML parser
         if: steps.gate.outputs.due == 'true'
         run: python -m pip install beautifulsoup4==4.13.4 openpyxl==3.1.5 Pillow==11.3.0
@@ -108,12 +147,32 @@ jobs:
         if: steps.gate.outputs.due == 'true'
         working-directory: fork
         run: python scripts/build_competitor_exports.py
+      - name: Record successful sync inputs
+        if: steps.gate.outputs.due == 'true'
+        working-directory: fork
+        env:
+          REPORTS_FINGERPRINT: ${{ steps.gate.outputs.reports_fingerprint }}
+          NEXT_FINGERPRINT: ${{ steps.gate.outputs.next_fingerprint }}
+          SYNC_DATE: ${{ steps.gate.outputs.sync_date }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          p = Path('data/upstream-sync-state.json')
+          p.parent.mkdir(parents=True, exist_ok=True)
+          p.write_text(json.dumps({
+              'schema_version': 1,
+              'upstream_reports_fingerprint': os.environ['REPORTS_FINGERPRINT'],
+              'next_input_fingerprint': os.environ['NEXT_FINGERPRINT'],
+              'last_successful_sync_kst': os.environ['SYNC_DATE'],
+          }, indent=2) + '\n', encoding='utf-8')
+          PY
       - name: Commit selected changes
         if: steps.gate.outputs.due == 'true'
         working-directory: fork
         run: |
           set -euo pipefail
-          git add -- index.html reports/bigboys reports/biggirls reports/toddlerboys reports/toddlergirls reports/tcom reports/feedback reports/girls-tcom reports/girls-feedback reports/toddler-boys-tcom reports/toddler-boys-feedback reports/toddler-girls-tcom reports/toddler-girls-feedback reports/competitors assets/logos data/raw-material.json
+          git add -- index.html reports/bigboys reports/biggirls reports/toddlerboys reports/toddlergirls reports/tcom reports/feedback reports/girls-tcom reports/girls-feedback reports/toddler-boys-tcom reports/toddler-boys-feedback reports/toddler-girls-tcom reports/toddler-girls-feedback reports/competitors assets/logos data/raw-material.json data/upstream-sync-state.json
           if git diff --cached --quiet; then echo 'No changes'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
