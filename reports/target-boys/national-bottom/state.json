@@ -1,5 +1,40 @@
 {
-  "fingerprint": "c1e5cf9119d83a1b0f96be73c473f31b94a235393a60916dedb6301741a22a3a",
-  "stats": [],
-  "files": []
+  "fingerprint": "677601c7ce194cdfa39db0161c409d632da5868abf20d044292ea0788c01888a",
+  "stats": [
+    {
+      "date": "2026-12-30",
+      "styles": 129,
+      "new": null,
+      "price_changes": null,
+      "colorways": 135,
+      "reviews": null,
+      "brands": {
+        "pacsun-kids": 12,
+        "converse": 6,
+        "lands-end": 22,
+        "french-toast": 4,
+        "childrens-place": 78,
+        "hope-henry": 7
+      },
+      "brand_new": {
+        "pacsun-kids": null,
+        "converse": null,
+        "lands-end": null,
+        "french-toast": null,
+        "childrens-place": null,
+        "hope-henry": null
+      }
+    }
+  ],
+  "files": [
+    "2026-12-30-diff.json",
+    "2026-12-30.html",
+    "All_Items_2026-12-30.xlsx",
+    "All_Items_2026-12-30_childrens-place.xlsx",
+    "All_Items_2026-12-30_converse.xlsx",
+    "All_Items_2026-12-30_french-toast.xlsx",
+    "All_Items_2026-12-30_hope-henry.xlsx",
+    "All_Items_2026-12-30_lands-end.xlsx",
+    "All_Items_2026-12-30_pacsun-kids.xlsx"
+  ]
 }
