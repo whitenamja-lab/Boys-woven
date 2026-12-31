@@ -1,0 +1,14 @@
+{
+  "brand": "M&S",
+  "market": "UK",
+  "currency": "GBP",
+  "scope": "clothing",
+  "complete_catalog": true,
+  "public_redistribution_authorized": true,
+  "source": "marksandspencer.com UK 키즈 목록(Girls·Boys·Baby clothing) 전수 · 2026-12-31 수집 · 신발·장난감·가방·주얼리·홈용품 제외 · 게시 허가: 사용자 확인(2026-12-31)",
+  "expected_counts": {
+    "Girls": 585,
+    "Boys": 513,
+    "Baby": 493
+  }
+}
