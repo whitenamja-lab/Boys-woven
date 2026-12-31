@@ -1,0 +1,86 @@
+name: Import approved incoming snapshot 2026-12-31
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '_incoming_upload/2026-12-31.zip'
+
+permissions:
+  contents: write
+concurrency:
+  group: sync-upstream-legacy-reports
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.SYNC_PUBLISH_TOKEN || github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate and extract approved snapshot
+        run: |
+          set -euo pipefail
+          if [ ! -f _incoming_upload/2026-12-31.zip ]; then echo 'Snapshot already imported or not present.'; exit 0; fi
+          python -m pip install Pillow==11.3.0
+          python - <<'PY'
+          import hashlib, importlib.util, stat, tempfile, zipfile
+          from pathlib import Path, PurePosixPath
+          from collections import Counter
+          archive=Path('_incoming_upload/2026-12-31.zip')
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()=='4e37f4533170e1481046f84afd1ab3b20e1a02dfcc2fbb9a1f7c2f25abf157be', 'Archive checksum mismatch'
+          scopes={'incoming/ms/2026-12-31':1502,'incoming/target-boys/2026-12-30':204}
+          with tempfile.TemporaryDirectory() as td:
+              root=Path(td)
+              with zipfile.ZipFile(archive) as z:
+                  files=[i for i in z.infolist() if not i.is_dir()]
+                  counts=Counter()
+                  seen=set()
+                  assert len(files)==1706 and sum(i.file_size for i in files)==4747321
+                  for i in files:
+                      p=PurePosixPath(i.filename)
+                      prefix='/'.join(p.parts[:3])
+                      assert not p.is_absolute() and '..' not in p.parts and prefix in scopes
+                      assert '\\' not in i.filename and not stat.S_ISLNK(i.external_attr>>16)
+                      assert p not in seen
+                      seen.add(p);counts[prefix]+=1
+                      assert p.suffix.lower() in {'.json','.csv','.jpg','.jpeg','.png','.webp'}
+                      dest=root/p
+                      dest.parent.mkdir(parents=True,exist_ok=True)
+                      dest.write_bytes(z.read(i))
+                  assert dict(counts)==scopes
+              def load_module(name):
+                  spec=importlib.util.spec_from_file_location(name,Path('scripts')/(name+'.py'))
+                  mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);return mod
+              ms=load_module('build_ms_reports')
+              target=load_module('build_target_boys_reports')
+              assert len(ms.load_snapshot(root/'incoming/ms/2026-12-31')['rows'])==1591
+              assert len(target.load_snapshot(root/'incoming/target-boys/2026-12-30/all-in-motion.json','all-in-motion')['products'])==73
+              assert len(target.load_snapshot(root/'incoming/target-boys/2026-12-30/national-bottom.json','national-bottom')['products'])==129
+              for rel in sorted(seen):
+                  dest=Path(rel)
+                  if dest.exists():
+                      assert dest.is_file() and not dest.is_symlink() and dest.read_bytes()==(root/rel).read_bytes(), f'Existing different file: {dest}'
+                  assert not any(p.is_symlink() for p in dest.parents), f'Unexpected symlink: {dest}'
+              for rel in sorted(seen):
+                  dest=Path(rel)
+                  if not dest.exists():
+                      dest.parent.mkdir(parents=True,exist_ok=True)
+                      dest.write_bytes((root/rel).read_bytes())
+              print('Verified and imported 1,706 files: M&S 1,591; All in Motion 73; national bottom 129.')
+          PY
+      - name: Commit only verified incoming files
+        run: |
+          set -euo pipefail
+          if [ ! -f _incoming_upload/2026-12-31.zip ]; then exit 0; fi
+          git add -- incoming/ms/2026-12-31 incoming/target-boys/2026-12-30
+          git rm -- _incoming_upload/2026-12-31.zip
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import verified M&S and Target Boys snapshots'
+          git push origin main
