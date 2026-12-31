@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'incoming/target-boys/**'
+      - '.github/workflows/target-boys-biweekly.yml'
   schedule:
     # Weekly check on Monday (KST 20:40), publish only supplied dated snapshots.
     - cron: '40 11 * * 1'
@@ -24,20 +25,38 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           token: ${{ secrets.SYNC_PUBLISH_TOKEN || github.token }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install report dependencies
         run: python -m pip install openpyxl==3.1.5 Pillow==11.3.0
-      - name: Build both Target Boys report groups
-        run: python scripts/build_target_boys_reports.py
-      - name: Commit only Target Boys reports and cards
+      - name: Build and publish on latest main (retry concurrent updates)
         run: |
           set -euo pipefail
-          git add -- index.html reports/target-boys
-          if git diff --cached --quiet; then echo 'No new verified data or report changes.'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update Target Boys biweekly reports'
-          git push
+          for attempt in 1 2 3 4 5; do
+            echo "Build attempt $attempt using latest origin/main"
+            git fetch --no-tags origin main
+            base=$(git rev-parse FETCH_HEAD)
+            # This is a disposable Actions checkout. Rebuild from the current
+            # remote head rather than merging stale generated index.html.
+            git reset --hard "$base"
+            python scripts/build_target_boys_reports.py
+            git add -- index.html reports/target-boys
+            if git diff --cached --quiet; then echo 'No changes to publish.'; exit 0; fi
+            git commit -m 'Update Target Boys biweekly reports'
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch --no-tags origin main
+            latest=$(git rev-parse FETCH_HEAD)
+            if [ "$latest" = "$base" ]; then
+              echo 'Push failed without a concurrent main update; check credentials or repository rules.'
+              exit 1
+            fi
+            echo 'main advanced during the build; retrying from its latest contents.'
+            sleep $((attempt * 2))
+          done
+          echo 'main kept changing; stopped without overwriting any remote work.'
+          exit 1
